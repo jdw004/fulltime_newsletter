@@ -185,12 +185,6 @@
     "title": "Software Engineer",
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557053350"
   },
-  "011af780c05084eb": {
-    "company": "SpaceX",
-    "first_seen": "2026-08-04",
-    "title": "Full Stack Engineer (Application Software)",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8675232002?gh_jid=8675232002"
-  },
   "01218bd218fdee1d": {
     "company": "Ramp",
     "first_seen": "2026-11-09",
@@ -593,12 +587,6 @@
     "title": "Software Engineer 1 - Shark",
     "url": "https://peak6group.wd1.myworkdayjobs.com/apexfintechsolutions/job/Austin-TX/Software-Engineer-I--ALDP-_JR103414-1"
   },
-  "041d8367b5610553": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Backend Engineer Graduate",
-    "url": "https://lifeattiktok.com/search/7665989305914984709"
-  },
   "041f8f42a75699f7": {
     "company": "SpaceX",
     "first_seen": "2026-11-16",
@@ -983,6 +971,12 @@
     "title": "Jr. Systems Engineer - Digital Engineering Course Development",
     "url": "https://kbr.wd5.myworkdayjobs.com/KBR_Careers/job/Chantilly-Virginia/Systems-Engineer--Digital-Engineering-Course-Development-_R2125981"
   },
+  "06bda6017d5f465b": {
+    "company": "TikTok",
+    "first_seen": "2026-12-03",
+    "title": "Machine Learning Engineer Graduate",
+    "url": "https://lifeattiktok.com/search/7667344113001384197"
+  },
   "06c1d57f46a68c91": {
     "company": "Qualtrics",
     "first_seen": "2026-11-02",
@@ -1037,6 +1031,12 @@
     "title": "Junior Software Developer - AI Focus",
     "url": "https://careers-bruno.icims.com/jobs/3336/job?mobile=true&needsRedirect=false"
   },
+  "06ff65b6de98d56b": {
+    "company": "Parsons",
+    "first_seen": "2026-12-03",
+    "title": "Software Developer",
+    "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---MD-Field-Location/Software-Developer_R189210"
+  },
   "071abee224ed4704": {
     "company": "Zensar",
     "first_seen": "2026-11-12",
@@ -1061,11 +1061,11 @@
     "title": "Software Engineer, Sensor Integration",
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5235253007?gh_jid=5235253007"
   },
-  "07286b2a881fec57": {
-    "company": "Anduril",
-    "first_seen": "2026-08-04",
-    "title": "Robotics Software Engineer ",
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4968127007?gh_jid=4968127007"
+  "073db114c43d9f6f": {
+    "company": "Capital One",
+    "first_seen": "2026-12-03",
+    "title": "Full-stack Engineer 4 (Python, PySpark, AWS)",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Full-stack-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1004242"
   },
   "073fcbcc73d68780": {
     "company": "The Boeing Company",
@@ -1505,6 +1505,12 @@
     "title": "Software Engineer II, Backend (Partner Merchant Interface)",
     "url": "https://job-boards.greenhouse.io/affirm/jobs/7590373003"
   },
+  "0a48998116fc6abc": {
+    "company": "METECS",
+    "first_seen": "2026-12-03",
+    "title": "Simulation Software Engineer",
+    "url": "https://metecs.applytojob.com/apply/WykvenszhG/Junior-Simulation-Software-Engineer"
+  },
   "0a4c15aa608f65d2": {
     "company": "Mimecast",
     "first_seen": "2026-09-01",
@@ -1727,12 +1733,6 @@
     "title": "New Grad 2027: Machine Learning Engineer (Master's)",
     "url": "https://go.vansh.nyc/L6"
   },
-  "0ba5e8ff7046b7cd": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Frontend Software Engineer Graduate - Global CRM",
-    "url": "https://lifeattiktok.com/search/7668561079544154373"
-  },
   "0bb1608ce14095ba": {
     "company": "Rovisys",
     "first_seen": "2026-11-08",
@@ -1949,12 +1949,6 @@
     "title": "AD&S, Air Vehicle Software Systems Engineer",
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5131822007?gh_jid=5131822007"
   },
-  "0d8e3a613f67a290": {
-    "company": "Salesforce",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer, Machine Learning (SWE II & SWE I)",
-    "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Software-Engineer--Machine-Learning--Senior--SWE-II---SWE-I-_JR328085-1"
-  },
   "0dae7161230331c6": {
     "company": "Tesla",
     "first_seen": "2026-10-25",
@@ -2032,6 +2026,18 @@
     "first_seen": "2026-10-25",
     "title": "Software Engineer",
     "url": "https://go.vansh.nyc/AJ"
+  },
+  "0e82243196d56f0d": {
+    "company": "Tesla",
+    "first_seen": "2026-12-03",
+    "title": "Firmware Software Development Engineer - SI Hardware",
+    "url": "https://www.tesla.com/careers/search/job/291734"
+  },
+  "0e9970c0216207ad": {
+    "company": "Capital One",
+    "first_seen": "2026-12-03",
+    "title": "Full Stack Engineer 4 (Global Payment Network)",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Riverwoods-IL/Full-Stack-Engineer-4--Global-Payment-Network-_R1006844-1"
   },
   "0ea578b99228a866": {
     "company": "Stripe",
@@ -2477,6 +2483,12 @@
     "title": "Systems Engineer 1",
     "url": "https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-IA-CEDAR-RAPIDS-192--1205-Continental-Place-NE--BLDG-192/Systems-Engineer-I--Onsite-_01867720"
   },
+  "11db39f27b9a965b": {
+    "company": "Axos Bank",
+    "first_seen": "2026-12-03",
+    "title": "AI Automation Developer",
+    "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/AI-Automation-Developer---JBATA_JR6053"
+  },
   "11db4387c13b42f7": {
     "company": "Affirm",
     "first_seen": "2026-09-17",
@@ -2866,12 +2878,6 @@
     "first_seen": "2026-09-01",
     "title": "Software Engineer, Target Tracking",
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5226944007?gh_jid=5226944007"
-  },
-  "144d6db1a68e994d": {
-    "company": "Agate Software",
-    "first_seen": "2026-08-04",
-    "title": "Software Developer 1",
-    "url": "https://jobs.lever.co/agatesoftware/60c278e1-9b47-4ba9-8961-0e0cf41e0739/apply"
   },
   "145c2babc19d1de9": {
     "company": "TikTok",
@@ -3293,6 +3299,12 @@
     "title": "Software Engineer 1",
     "url": "https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Silver-Spring-MD/Software-Engineer-I_JR2898"
   },
+  "16cf0c4e1d103dde": {
+    "company": "EAi Technologies",
+    "first_seen": "2026-12-03",
+    "title": "Physics/Math Graduate Software Developer",
+    "url": "https://eaiti.applytojob.com/apply/04bnB7a43f/PhysicsMath-Graduate-Entry-Level-Software-Developer"
+  },
   "172495d0b025ea0e": {
     "company": "RTX",
     "first_seen": "2026-08-19",
@@ -3586,12 +3598,6 @@
     "first_seen": "2026-11-06",
     "title": "Software Sustainment Engineer - Software Developer",
     "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/University--Software-Developer_R0249796"
-  },
-  "18f282487dbf2a67": {
-    "company": "Robinhood",
-    "first_seen": "2026-08-04",
-    "title": "Software Developer, Kubernetes Compute",
-    "url": "https://boards.greenhouse.io/robinhood/jobs/7770009?t=gh_src=&gh_jid=7770009"
   },
   "18fa31e1609e9a7f": {
     "company": "SpaceX",
@@ -3995,12 +4001,6 @@
     "title": "Software Engineer 1 - Ground Software",
     "url": "https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Centennial-CO/Software-Engineer-I---Ground-Software_R26393-1"
   },
-  "1b68bfcacdb68f52": {
-    "company": "Northrop Grumman",
-    "first_seen": "2026-08-04",
-    "title": "Embedded Software Engineer - Mission and Displays",
-    "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/Associate-Embedded---Embedded-Software-Engineer---Mission-and-Displays_R10243614-1"
-  },
   "1b79d5f718a511b6": {
     "company": "Salesforce",
     "first_seen": "2026-10-02",
@@ -4024,6 +4024,12 @@
     "first_seen": "2026-11-16",
     "title": "Junior Robotics Software Engineer",
     "url": "https://app.dover.com/apply/alpha1robotics/7f098d3e-3028-4522-bec7-4d5c16220a92"
+  },
+  "1b937d9971b78bbc": {
+    "company": "ByteDance",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer Graduate - AI Infrastructure Compute",
+    "url": "https://jobs.bytedance.com/en/position/7667334059728341253/detail"
   },
   "1b9cf446320863b1": {
     "company": "Anduril",
@@ -4445,6 +4451,12 @@
     "title": "Full Stack Engineer 4",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-Stack-Engineer-4_R1002070-1"
   },
+  "1ec2c5d96cab678e": {
+    "company": "Robinhood",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer, Agentic Trading",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8406591?t=gh_src=&gh_jid=8406591"
+  },
   "1ec87c97aab7f2e0": {
     "company": "Akuna Capital",
     "first_seen": "2026-10-29",
@@ -4517,6 +4529,12 @@
     "title": "Salesforce Developer - Loss Prevention",
     "url": "https://tjx.wd1.myworkdayjobs.com/tjx_external/job/Marlborough-MA-01752/Salesforce-Developer_REQ147178"
   },
+  "1f2fea661fc3f077": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-03",
+    "title": "Fluid Systems Engineer, Solar Cell Factory (Starlink)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8672670002?gh_jid=8672670002"
+  },
   "1f394027012039cd": {
     "company": "Robinhood",
     "first_seen": "2026-09-23",
@@ -4528,12 +4546,6 @@
     "first_seen": "2026-11-17",
     "title": "New Grad 2027: Junior Forward Deployed Software Engineer",
     "url": "https://jobs.lever.co/crosscountry-consulting/5f8a920b-77ed-4200-b37d-1f5d68c1bc21"
-  },
-  "1f427bc76dc77aa1": {
-    "company": "Salesforce",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineering SMTS/LMTS",
-    "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Software-Engineering-SMTS-LMTS_JR310367"
   },
   "1f55c012fa3a9622": {
     "company": "Johns Hopkins Applied Physics Laboratory",
@@ -4594,12 +4606,6 @@
     "first_seen": "2026-08-25",
     "title": "Software Engineer, Performance Lab and Tools",
     "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Performance-Lab-and-Tools_JR2024097"
-  },
-  "1f94b64771ac5478": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Machine Learning Engineer Graduate - Ads Signal & Measurement",
-    "url": "https://lifeattiktok.com/search/7669700358734170373"
   },
   "1f979e2f4b76a34e": {
     "company": "Amentum",
@@ -4703,6 +4709,12 @@
     "title": "Software Engineer",
     "url": "https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/San-Antonio-Home-Office-I/Software-Engineer---Entry-Level_R0121057-1"
   },
+  "2042829ef78bead5": {
+    "company": "PayPal",
+    "first_seen": "2026-12-03",
+    "title": "Machine Learning Engineer",
+    "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer_R0139483"
+  },
   "2082b5a754a2a0c2": {
     "company": "Nidec",
     "first_seen": "2026-11-15",
@@ -4798,12 +4810,6 @@
     "first_seen": "2026-09-16",
     "title": "Floor Trader",
     "url": "https://job-boards.greenhouse.io/drweng/jobs/8207750"
-  },
-  "20ffe350a247b54c": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Backend Software Engineer Graduate - Digital Content Center",
-    "url": "https://lifeattiktok.com/search/7668843238309824773"
   },
   "210c5bcf76e36969": {
     "company": "Paperless Parts",
@@ -5014,12 +5020,6 @@
     "first_seen": "2026-11-26",
     "title": "Junior Software Developer",
     "url": "https://wellhealthtechnologiescorp.applytojob.com/apply/5kq5CE1n76/Junior-Software-Developer"
-  },
-  "22c989d1a3715298": {
-    "company": "Palantir",
-    "first_seen": "2026-08-04",
-    "title": "Platform Engineer - Identity Infrastructure",
-    "url": "https://jobs.lever.co/palantir/721fe5ca-73b8-4223-826e-93a528194821"
   },
   "22d80b4209529f9b": {
     "company": "SpaceX",
@@ -5477,6 +5477,12 @@
     "title": "Robotic Software Engineer, Omen",
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5183150007?gh_jid=5183150007"
   },
+  "25ffbd7ff1a5a323": {
+    "company": "TikTok",
+    "first_seen": "2026-12-03",
+    "title": "Machine Learning Engineer Graduate",
+    "url": "https://lifeattiktok.com/search/7665797203155896581"
+  },
   "2609d6729a83ceaf": {
     "company": "L3Harris Technologies",
     "first_seen": "2026-09-03",
@@ -5585,6 +5591,12 @@
     "title": "Software Engineer, Host Assurance",
     "url": "https://jobs.ashbyhq.com/openai/0b9e565a-ae5f-40fc-8350-b59f71f76df1"
   },
+  "26a777ac1193b3dc": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-03",
+    "title": "RF Front-End Module Design Engineer (RFIC Engineering)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8970010002?gh_jid=8970010002"
+  },
   "26c21891df109096": {
     "company": "Capital One",
     "first_seen": "2026-10-06",
@@ -5644,12 +5656,6 @@
     "first_seen": "2026-08-07",
     "title": "Software Engineer, Data Platform Team",
     "url": "https://www.coinbase.com/careers/positions/8113286?gh_jid=8113286"
-  },
-  "27631c806d686ace": {
-    "company": "Robert Half",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer 1 - Generative AI Applications",
-    "url": "https://roberthalf.wd1.myworkdayjobs.com/roberthalfcareers/job/NEW-YORK-MIDTOWN/Software-Engineer-I--Generative-AI-Applications_JR-261077"
   },
   "2779bedfeee15f1c": {
     "company": "Affirm",
@@ -6029,6 +6035,12 @@
     "title": "Software Engineer 1",
     "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IN-FT-WAYNE-150A--1010-Production-Rd--BLDG-150A/Software-Engineer-I--Onsite_01881108"
   },
+  "2a33adf7af90c705": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer (Starlink Community)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8968047002?gh_jid=8968047002"
+  },
   "2a4e8f7c8bbf4e7e": {
     "company": "CSI",
     "first_seen": "2026-11-10",
@@ -6107,12 +6119,6 @@
     "title": "Software Engineer, V-Force",
     "url": "https://go.vansh.nyc/DF"
   },
-  "2ae84cc8c7e9fb7a": {
-    "company": "SOCOTEC Global",
-    "first_seen": "2026-08-04",
-    "title": "Junior Software Engineer",
-    "url": "https://jobs.smartrecruiters.com/Socotec/744000141326319"
-  },
   "2ae97818263e08f1": {
     "company": "Anduril",
     "first_seen": "2026-10-26",
@@ -6124,6 +6130,12 @@
     "first_seen": "2026-11-01",
     "title": "New Grad 2027: Machine Learning Engineer, E-Commerce Risk Control",
     "url": "https://joinbytedance.com/search/7675477660855781637"
+  },
+  "2af4fff2cd461bfc": {
+    "company": "Salesforce",
+    "first_seen": "2026-12-03",
+    "title": "Systems Engineer (Level 6 or 7), Workday",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Texas---Dallas/Systems-Engineer--Level-6-or-7-_JR366398"
   },
   "2b0cca56047363ce": {
     "company": "RTX",
@@ -6148,12 +6160,6 @@
     "first_seen": "2026-10-20",
     "title": "Software Development Engineer",
     "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/23408"
-  },
-  "2b38aa95972e486a": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Machine Learning Engineer New Grad - Search Ads",
-    "url": "https://lifeattiktok.com/search/7669698543896054069"
   },
   "2b59ef987befe1a8": {
     "company": "Peraton",
@@ -6262,12 +6268,6 @@
     "first_seen": "2026-08-19",
     "title": "Machine Learning Engineer",
     "url": "https://jobs.ashbyhq.com/deeter-analytics/2c12339b-d302-427c-9a73-d825b4b942b0/application?embed=true"
-  },
-  "2c44f04e6ecb853c": {
-    "company": "Analytical Mechanics Associates",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer",
-    "url": "https://amainc.wd12.myworkdayjobs.com/ama_careers/job/Mountain-View-CA/Software-Engineer_R-100728"
   },
   "2c646074f1a35fd5": {
     "company": "Tesla",
@@ -6527,12 +6527,6 @@
     "title": "Software Engineer, DOCA Networking",
     "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Palestine-Rawabi/Software-Engineer--DOCA-Networking_JR2024811"
   },
-  "2e276d30cd0cfc12": {
-    "company": "Netsmart",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer",
-    "url": "https://ntst.wd1.myworkdayjobs.com/careers/job/Overland-Park-KS/Software-Engineer----Dec26-May-27-Grads-_R015658"
-  },
   "2e43c8a14fe8daf5": {
     "company": "Capital One",
     "first_seen": "2026-10-07",
@@ -6604,6 +6598,12 @@
     "first_seen": "2026-10-25",
     "title": "Software Engineer - Hypervisor",
     "url": "https://go.vansh.nyc/lR"
+  },
+  "2ebf9b62f45cd872": {
+    "company": "Anduril",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer, Secure Communications ",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5111318007?gh_jid=5111318007"
   },
   "2ec3b2e1eb791232": {
     "company": "Palo Alto Networks",
@@ -6718,6 +6718,12 @@
     "first_seen": "2026-11-19",
     "title": "Linux Software Engineer",
     "url": "https://careers.hpe.com/us/en/job/1217876"
+  },
+  "2f5141d0c6b2791b": {
+    "company": "Stellar Science",
+    "first_seen": "2026-12-03",
+    "title": "Emerging Modern C++ Software Developer",
+    "url": "https://stellarscience.applytojob.com/apply/7gp90TxJAT/Emerging-Modern-C-Software-Developer-ABQ"
   },
   "2f529982fd78fef3": {
     "company": "OpenAI",
@@ -7079,6 +7085,12 @@
     "title": "Autonomous Software Engineer New Grad",
     "url": "https://jobs.ashbyhq.com/shield/c0735824-2b3c-46a2-a888-99e7376a9606/application?embed=true"
   },
+  "31c80e0400a8ba93": {
+    "company": "ByteDance",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer New Grad - AI Infrastructure-Compute Efficiency & Scheduling",
+    "url": "https://jobs.bytedance.com/en/position/7668799020705679669/detail"
+  },
   "31def0770d7b3694": {
     "company": "SpaceX",
     "first_seen": "2026-10-26",
@@ -7306,6 +7318,12 @@
     "first_seen": "2026-09-01",
     "title": "Software Engineer",
     "url": "https://careers-sri.icims.com/jobs/6468/job?mobile=true&needsRedirect=false"
+  },
+  "3357cf9e45052926": {
+    "company": "Parsons",
+    "first_seen": "2026-12-03",
+    "title": "Software Developer",
+    "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---MD-Field-Location/Software-Developer_R189257"
   },
   "335daf58c42e756b": {
     "company": "AMD",
@@ -7835,6 +7853,12 @@
     "title": "SDK Platform Engineer",
     "url": "https://go.vansh.nyc/DB"
   },
+  "3620da54f6884bf8": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer - Starlink Aviation",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8968043002"
+  },
   "3622c45c28b443d6": {
     "company": "RTX",
     "first_seen": "2026-10-14",
@@ -7972,6 +7996,12 @@
     "first_seen": "2026-10-25",
     "title": "Systems Engineer, Collision Avoidance, Autonomy & Robotics",
     "url": "https://go.vansh.nyc/oa"
+  },
+  "36efdb2a02408039": {
+    "company": "Nike",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer 1 - CP&I",
+    "url": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-97300"
   },
   "370100dc6101b321": {
     "company": "Fab2",
@@ -8249,6 +8279,12 @@
     "title": "Software Engineer - Product Platform Security",
     "url": "https://www.rubrik.com/company/careers/departments/job.8243737?gh_jid=8243737"
   },
+  "388a677ca5cc2dee": {
+    "company": "Honeywell Aerospace",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer 1",
+    "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/129960"
+  },
   "38978ea2fc42e8e3": {
     "company": "NVIDIA",
     "first_seen": "2026-10-10",
@@ -8266,12 +8302,6 @@
     "first_seen": "2026-09-23",
     "title": "Machine Learning Engineer 5 (IC)",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Machine-Learning-Engineer-5--IC-_R1001797-1"
-  },
-  "38af0e79a8b866da": {
-    "company": "Anduril",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer, Air & Missile Defense",
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5203040007?gh_jid=5203040007"
   },
   "38bb13ecd35749bb": {
     "company": "True Anomaly",
@@ -8338,6 +8368,12 @@
     "first_seen": "2026-10-08",
     "title": "Machine Learning Engineer, Radar",
     "url": "https://stripe.com/jobs/search?gh_jid=8243617"
+  },
+  "38f632bd9c937871": {
+    "company": "TikTok",
+    "first_seen": "2026-12-03",
+    "title": "Machine Learning Engineer Graduate",
+    "url": "https://lifeattiktok.com/search/7667346543553710389"
   },
   "38fd7917acb11f5f": {
     "company": "C3.ai",
@@ -8494,12 +8530,6 @@
     "first_seen": "2026-09-25",
     "title": "Quantitative Developer Grad",
     "url": "https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4419326009"
-  },
-  "3a66a33c6dfd8a94": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Backend Engineer Graduate - User Growth",
-    "url": "https://lifeattiktok.com/search/7665986019233958197"
   },
   "3a73407d00e4a8dc": {
     "company": "OpenAI",
@@ -8939,12 +8969,6 @@
     "title": "New Grad: Software Engineer, Routing",
     "url": "https://go.vansh.nyc/m2"
   },
-  "3d1c1c80297d599f": {
-    "company": "Salesforce",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineering MTS/SMTS (Salesforce Core Platform)",
-    "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/North-Carolina---Raleigh/Software-Engineering-MTS-SMTS--Salesforce-Core-Platform-_JR352953"
-  },
   "3d20224d43f57914": {
     "company": "Capital One",
     "first_seen": "2026-10-15",
@@ -8956,6 +8980,12 @@
     "first_seen": "2026-09-23",
     "title": "Full-Stack Engineer 4, DevOps (Network Automation)",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-Stack-Engineer-4--DevOps--Network-Automation-_R1001428"
+  },
+  "3d312609bb2f6b0e": {
+    "company": "TikTok",
+    "first_seen": "2026-12-03",
+    "title": "Machine Learning Engineer Graduate - Brand Ads",
+    "url": "https://lifeattiktok.com/search/7668698260232702261"
   },
   "3d3160ddb7bbb9a3": {
     "company": "Canonical",
@@ -9178,6 +9208,12 @@
     "first_seen": "2026-11-11",
     "title": "New Grad: Backend Engineer",
     "url": "https://apply.workable.com/j/472CF47F60"
+  },
+  "3eb01216971333b6": {
+    "company": "TikTok",
+    "first_seen": "2026-12-03",
+    "title": "Machine Learning Engineer New Grad - Data Search Visual Search",
+    "url": "https://lifeattiktok.com/search/7667349591747758341"
   },
   "3ebe5f684fe04356": {
     "company": "Salesforce",
@@ -9491,12 +9527,6 @@
     "title": "Software Engineering IC2",
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557050639"
   },
-  "406d246b6b6be41f": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Frontend Software Engineer Graduate - Global E-commerce",
-    "url": "https://lifeattiktok.com/search/7668828193675036981"
-  },
   "40705829d990d27e": {
     "company": "RTX",
     "first_seen": "2026-09-10",
@@ -9538,6 +9568,12 @@
     "first_seen": "2026-11-12",
     "title": "Network and Systems Engineer",
     "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Network-and-Systems-Engineer_R-00196745"
+  },
+  "40b73444d43e7e67": {
+    "company": "TikTok",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer New Grad - Ads Measurement Signal Technology",
+    "url": "https://lifeattiktok.com/search/7668717356843977013"
   },
   "40c8cd09124eed1a": {
     "company": "Secureframe",
@@ -9886,6 +9922,12 @@
     "first_seen": "2026-09-14",
     "title": "Software Engineer",
     "url": "https://jobs.smartrecruiters.com/ServiceNow/744000149338366"
+  },
+  "42e02dbe9458fcc4": {
+    "company": "EAi Technologies",
+    "first_seen": "2026-12-03",
+    "title": "Entry Level Software Developer",
+    "url": "https://eaiti.applytojob.com/apply/Y16NUsHVnd/Entry-Level-Software-Developer"
   },
   "42ee700c65f97831": {
     "company": "Boeing",
@@ -10283,6 +10325,12 @@
     "title": "Software Engineer (Master's)",
     "url": "https://amat.wd1.myworkdayjobs.com/External/job/ChandlerAZ/Software-Engineer--New-College-Grad--Master-s--Chandler--AZ-_R2627911"
   },
+  "458db40c7540e48b": {
+    "company": "Capital One",
+    "first_seen": "2026-12-03",
+    "title": "Full Stack Engineer 4 (Java, Python, AWS)",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--Java--Python--AWS-_R1005728-1"
+  },
   "45994cd256078f27": {
     "company": "ByteDance",
     "first_seen": "2026-09-04",
@@ -10529,6 +10577,12 @@
     "title": "Java Software Engineer",
     "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Colorado-Aurora/Northrop-Grumman--SkillBridge--Java-Software-Engineer-Level-1-or-2_R10248772"
   },
+  "4799391a49e76431": {
+    "company": "General Dynamics Mission Systems",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer Entry Level",
+    "url": "https://careers-gdms.icims.com/jobs/84313/job?mobile=true&needsRedirect=false"
+  },
   "479cd329fe2f1360": {
     "company": "Stripe",
     "first_seen": "2026-09-28",
@@ -10570,12 +10624,6 @@
     "first_seen": "2026-08-07",
     "title": "Software Engineer 1",
     "url": "https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Software-Engineer-I_R1480"
-  },
-  "47e301b5baca5671": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Machine Learning Engineer New Grad - Performance Monetization",
-    "url": "https://lifeattiktok.com/search/7669691374918011141"
   },
   "47e6d45d43a8cbc1": {
     "company": "Capital One",
@@ -10973,6 +11021,12 @@
     "title": "Software Engineer, Data & Observability Platforms — MTS/SMTS",
     "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Software-Engineer--Data---Observability-Platforms---MTS-SMTS_JR360029"
   },
+  "4a672ca9215774b7": {
+    "company": "TikTok",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer Graduate - Ads Delivery",
+    "url": "https://lifeattiktok.com/search/7668662545059023157"
+  },
   "4a6a2797630bd1f3": {
     "company": "Capital One",
     "first_seen": "2026-09-22",
@@ -11015,6 +11069,12 @@
     "title": "Software Engineer, Backend",
     "url": "https://stripe.com/jobs/search?gh_jid=8198280"
   },
+  "4a89b094f24c7b93": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer, Simulation",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8966378002?gh_jid=8966378002"
+  },
   "4a8a02c1ee9ad473": {
     "company": "SpaceX",
     "first_seen": "2026-08-13",
@@ -11032,6 +11092,12 @@
     "first_seen": "2026-09-16",
     "title": "HVAC Programmer ",
     "url": "https://boards.greenhouse.io/spacex/jobs/8814662002?gh_jid=8814662002"
+  },
+  "4ab9510d9a64724b": {
+    "company": "Capital One",
+    "first_seen": "2026-12-03",
+    "title": "Full Stack Engineer 5",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-Stack-Engineer-5_R1005840-1"
   },
   "4abea2496d795fc3": {
     "company": "SpaceX",
@@ -11597,6 +11663,12 @@
     "title": "Embedded Software Developer 2",
     "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-R01--2000-E-Imperial-Hwy--BLDG-R01/Embedded-Software-Developer-II--Onsite-_01881180"
   },
+  "4e5d14d3357bb50d": {
+    "company": "TikTok",
+    "first_seen": "2026-12-03",
+    "title": "Machine Learning Engineer New Grad - Recommendation",
+    "url": "https://lifeattiktok.com/search/7663389745178757429"
+  },
   "4e8a2c16b446c1c8": {
     "company": "RTX",
     "first_seen": "2026-08-11",
@@ -11668,6 +11740,12 @@
     "first_seen": "2026-10-25",
     "title": "Software Engineer I",
     "url": "https://go.vansh.nyc/iP"
+  },
+  "4f05196d36fb4335": {
+    "company": "ByteDance",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer New Grad - AI Infra Compute",
+    "url": "https://jobs.bytedance.com/en/position/7667303429264115973/detail"
   },
   "4f102e3d40791328": {
     "company": "State Farm",
@@ -12143,12 +12221,6 @@
     "title": "Infrastructure Engineer, Kubernetes",
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5177879007?gh_jid=5177879007"
   },
-  "5215b7c282f1e28c": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer New Grad - Ads Infrastructure",
-    "url": "https://lifeattiktok.com/search/7668879883938203957"
-  },
   "522670f4bcbd6460": {
     "company": "Nooks",
     "first_seen": "2026-11-28",
@@ -12365,6 +12437,12 @@
     "title": "CFD Solver Developer",
     "url": "https://apply.workable.com/flexcompute/j/EF3D90A736/apply"
   },
+  "53878477df8c151e": {
+    "company": "IntelliGenesis",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer 0",
+    "url": "http://intelligenesis.applytojob.com/apply/JgkJsYNePv/Software-Engineer-Level-0"
+  },
   "5394831a9a89022d": {
     "company": "Alation",
     "first_seen": "2026-08-31",
@@ -12430,12 +12508,6 @@
     "first_seen": "2026-09-12",
     "title": "Software Engineer, Robotics Tracking and Fusion",
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5236493007?gh_jid=5236493007"
-  },
-  "541d771adf70d806": {
-    "company": "Gearset",
-    "first_seen": "2026-08-04",
-    "title": "Graduate Software Engineer",
-    "url": "https://jobs.ashbyhq.com/gearset/4584873d-9645-4241-84bc-36cc4c504e7e/application?embed=true"
   },
   "5423e694fac2b9fe": {
     "company": "Palo Alto Networks",
@@ -12605,6 +12677,12 @@
     "title": "Graduate C++ Software Engineer",
     "url": "https://go.vansh.nyc/l1"
   },
+  "55b5e30f289cccaa": {
+    "company": "TikTok",
+    "first_seen": "2026-12-03",
+    "title": "Backend Software Engineer Graduate - Risk & Response",
+    "url": "https://lifeattiktok.com/search/7663032057264244997"
+  },
   "55cd82a76f7dc04c": {
     "company": "SeatGeek",
     "first_seen": "2026-11-09",
@@ -12742,6 +12820,18 @@
     "first_seen": "2026-10-27",
     "title": "Full-stack Engineer 4 - Intelligent Foundations and Experiences (IFX)",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1004242"
+  },
+  "566ada8623b7aca4": {
+    "company": "WonderBotz",
+    "first_seen": "2026-12-03",
+    "title": "Junior Software Engineer",
+    "url": "https://wonderbotz.applytojob.com/apply/RrI9QanYDY/Junior-Software-Engineer"
+  },
+  "5671145420900c21": {
+    "company": "TikTok",
+    "first_seen": "2026-12-03",
+    "title": "Machine Learning Engineer New Grad",
+    "url": "https://lifeattiktok.com/search/7668376903708281141"
   },
   "5677ff78c6214aea": {
     "company": "Charles Schwab",
@@ -13103,11 +13193,23 @@
     "title": "Scientific Software Engineer",
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5207733007?gh_jid=5207733007"
   },
+  "58a058067b2b846a": {
+    "company": "TikTok",
+    "first_seen": "2026-12-03",
+    "title": "Backend Software Engineer New Grad - Trust & Safety",
+    "url": "https://lifeattiktok.com/search/7664533229944178949"
+  },
   "58a266be424c6591": {
     "company": "Apple",
     "first_seen": "2026-10-25",
     "title": "Software Engineer",
     "url": "https://go.vansh.nyc/zd"
+  },
+  "58a6f430614c4203": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer, Telemetry - Top Secret Clearance (Starlink)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8656274002?gh_jid=8656274002"
   },
   "58a861acaef13e4c": {
     "company": "Rilla",
@@ -13276,12 +13378,6 @@
     "first_seen": "2026-09-28",
     "title": "Full-stack Engineer 4",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1001859-1"
-  },
-  "59f6ca5fe993fc27": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Graduate Software Engineer - Ads Interface",
-    "url": "https://lifeattiktok.com/search/7668855346857019701"
   },
   "59fbb87712623bcd": {
     "company": "N1",
@@ -13528,6 +13624,12 @@
     "first_seen": "2026-09-22",
     "title": "Full-stack Engineer 4 - Intelligent Foundations and Experiences (IFX)",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Full-stack-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1001580-1"
+  },
+  "5bd347396877c33b": {
+    "company": "TikTok",
+    "first_seen": "2026-12-03",
+    "title": "Machine Learning Engineer New Grad - Data Search - Visual Search",
+    "url": "https://lifeattiktok.com/search/7667346535273007413"
   },
   "5be73229afc420ed": {
     "company": "Adobe",
@@ -13804,6 +13906,12 @@
     "first_seen": "2026-10-25",
     "title": "Software Engineer",
     "url": "https://go.vansh.nyc/lN"
+  },
+  "5e0db160bc44a533": {
+    "company": "TikTok",
+    "first_seen": "2026-12-03",
+    "title": "Machine Learning Engineer Graduate - Trust and Safety",
+    "url": "https://lifeattiktok.com/search/7665994926854555909"
   },
   "5e16d0ee8294b553": {
     "company": "Pylon",
@@ -14357,23 +14465,11 @@
     "title": "Entry Level Programmer / Developer",
     "url": "https://jobs.smartrecruiters.com/MarlabsInc1/82334887"
   },
-  "61da2a5e90c2f8cb": {
-    "company": "Pariveda Solutions",
-    "first_seen": "2026-08-04",
-    "title": "Entry Level Software Engineer",
-    "url": "https://jobs.ashbyhq.com/pariveda/cc4fc0be-c414-4aba-a15d-64daa03476a0/application?embed=true"
-  },
   "61dd437fb216091d": {
     "company": "NVIDIA",
     "first_seen": "2026-11-06",
     "title": "CPU Performance Developer Technology Engineer",
     "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/CPU-Performance-Developer-Technology-Engineer_JR2023977"
-  },
-  "61e0bc7efff32cc4": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Machine Learning Engineer Graduate - Data Search Recommendation Global E-Commerce",
-    "url": "https://lifeattiktok.com/search/7668384123840514309"
   },
   "61f8bc18bbabf087": {
     "company": "Salesforce",
@@ -14500,12 +14596,6 @@
     "first_seen": "2026-09-08",
     "title": "Web Developer ",
     "url": "https://boards.greenhouse.io/robinhood/jobs/7543005?t=gh_src=&gh_jid=7543005"
-  },
-  "62d852dc18425bc3": {
-    "company": "NVIDIA",
-    "first_seen": "2026-08-04",
-    "title": "Systems Software Engineer New Grad",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-OR-Hillsboro/Systems-Software-Engineer---New-College-Grad-2026_JR2017083"
   },
   "62ef6e7a3173e5b4": {
     "company": "Cursor",
@@ -14963,6 +15053,12 @@
     "title": "Software Engineer, AI Systems Performance Modeling, Dojo",
     "url": "https://go.vansh.nyc/kQ"
   },
+  "65bef36e608fd00a": {
+    "company": "Adobe",
+    "first_seen": "2026-12-03",
+    "title": "Machine Learning Engineer New Grad",
+    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173575"
+  },
   "65c00bf31baabc58": {
     "company": "SpaceX",
     "first_seen": "2026-12-01",
@@ -15052,12 +15148,6 @@
     "first_seen": "2026-10-26",
     "title": "Backend Software Engineer, Applied Foundations",
     "url": "https://jobs.ashbyhq.com/openai/b398e1c6-0c32-4464-bb34-6ccda901b688"
-  },
-  "6629064cbd6fc7a4": {
-    "company": "ByteDance",
-    "first_seen": "2026-08-04",
-    "title": "3D Graphics Innovation Engineer - PICO Foundation-Developer Technology",
-    "url": "https://jobs.bytedance.com/en/position/7667926830305528117/detail"
   },
   "662aa5b652dc08dd": {
     "company": "SpaceX",
@@ -15179,6 +15269,12 @@
     "title": "Systems Engineer 1",
     "url": "https://simventions.jibeapply.com/jobs/1626?icims=1"
   },
+  "66d716ef15e2c6c9": {
+    "company": "RTX",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer 1",
+    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-VA-STERLING-291--22640-Davis-Dr--DAVIS/Software-Engineer-I--Onsite-_01892376"
+  },
   "66e0ab6e4d412126": {
     "company": "Anduril",
     "first_seen": "2026-09-12",
@@ -15226,6 +15322,12 @@
     "first_seen": "2026-09-04",
     "title": "GTM Business Systems Engineer – Post Sales",
     "url": "https://jobs.ashbyhq.com/ramp/696bc715-794c-4a0c-967d-d7f8b637b392"
+  },
+  "6727f3f1825eacd3": {
+    "company": "Monarch Quantum",
+    "first_seen": "2026-12-03",
+    "title": "Robotics Software Engineer",
+    "url": "https://apply.workable.com/monarch-quantum/j/A4277C493D/apply"
   },
   "67293160297c65ce": {
     "company": "RTX",
@@ -15797,6 +15899,12 @@
     "title": "Software Developer - Full time",
     "url": "https://jobs.smartrecruiters.com/MiracleSoftwareSystem1/743999691008059"
   },
+  "6b9027a35eed3c2c": {
+    "company": "OpenAI",
+    "first_seen": "2026-12-03",
+    "title": "Frontend Software Engineer, Dots",
+    "url": "https://jobs.ashbyhq.com/openai/3b34eb10-25b0-4a97-bd6d-05fc90ad4981"
+  },
   "6b93e79927ab4f82": {
     "company": "OpenAI",
     "first_seen": "2026-10-29",
@@ -16169,6 +16277,12 @@
     "title": "Software Engineer 1 - Gen4 Tactical Airborne Radar",
     "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-R01--2000-E-Imperial-Hwy--BLDG-R01/Software-Engineer-I---Gen4-Tactical-Airborne-Radar_01874418"
   },
+  "6daeb3bc19322826": {
+    "company": "TikTok",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer Graduate - MLOps",
+    "url": "https://lifeattiktok.com/search/7668700671828707589"
+  },
   "6db320f0573981dc": {
     "company": "Palantir",
     "first_seen": "2026-10-26",
@@ -16474,6 +16588,12 @@
     "first_seen": "2026-09-08",
     "title": "Software Engineer 1",
     "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Sunrise-FL/Software-Engineer-I_8682"
+  },
+  "6fcfbf32a29064be": {
+    "company": "RTX",
+    "first_seen": "2026-12-03",
+    "title": "Systems Engineer 2 - Navy Radars",
+    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-RI-PORTSMOUTH-PS1--1847-W-Main-Rd--NIMITZ-BLDG/Systems-Engrg-2--Navy-Radars-Portsmouth--RI_01892539"
   },
   "70014d92cf09f154": {
     "company": "Johns Hopkins Applied Physics Laboratory",
@@ -16877,6 +16997,12 @@
     "title": "Vehicle Systems Software Engineer - Multidisciplinary Guidance Navigation & Control",
     "url": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Vehicle-Systems-Software-Engineer_R016604"
   },
+  "725f9ec3e4671340": {
+    "company": "Microsoft",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer - Red Team",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557045558"
+  },
   "72693f26b5efbf40": {
     "company": "Palantir",
     "first_seen": "2026-10-20",
@@ -16978,6 +17104,12 @@
     "first_seen": "2026-10-02",
     "title": "Artificial Intelligence/Machine Learning Engineer 1",
     "url": "https://careers-peraton.icims.com/jobs/171539/job?mobile=true&needsRedirect=false"
+  },
+  "73520760a1b48078": {
+    "company": "Space Dynamics Laboratory",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer",
+    "url": "https://spacedynamicslaboratory.applytojob.com/apply/lyGLfHnIwb/Software-Engineer"
   },
   "7356b89073aa12ab": {
     "company": "Stripe",
@@ -17104,6 +17236,12 @@
     "first_seen": "2026-11-01",
     "title": "New Grad 2027: Machine Learning Engineer, TikTok Recommendation",
     "url": "https://lifeattiktok.com/search/7663389745178757429"
+  },
+  "741ea26ba7957c2d": {
+    "company": "TikTok",
+    "first_seen": "2026-12-03",
+    "title": "Backend Software Engineer New Grad - Feed Safety",
+    "url": "https://lifeattiktok.com/search/7663028952600807733"
   },
   "74223c3edc33569c": {
     "company": "Salesforce",
@@ -17236,6 +17374,12 @@
     "first_seen": "2026-09-30",
     "title": "Full-stack Engineer 4, Agentic Orchestration",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Full-stack-Engineer-4--Agentic-Orchestration_R1002667"
+  },
+  "75080fc966fafcf5": {
+    "company": "Anduril",
+    "first_seen": "2026-12-03",
+    "title": "Mission Software Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5314337007?gh_jid=5314337007"
   },
   "75164b80a8d22141": {
     "company": "SpaceX",
@@ -17885,12 +18029,6 @@
     "title": "Software Engineer I, Cloud",
     "url": "https://job-boards.greenhouse.io/extrahopnetworks/jobs/6119816004"
   },
-  "78d8908f76317341": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Backend Software Engineer Graduate - Global E-commerce",
-    "url": "https://lifeattiktok.com/search/7668824169648097541"
-  },
   "78dae5160be0d01c": {
     "company": "Prime Controls",
     "first_seen": "2026-11-05",
@@ -18149,12 +18287,6 @@
     "title": "Systems Engineer - Missile Defense",
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5272035007?gh_jid=5272035007"
   },
-  "7a9121100b8e4ea4": {
-    "company": "Samsara",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer 1 New Grad",
-    "url": "https://www.samsara.com/company/careers/roles/8097343?gh_jid=8097343"
-  },
   "7a94401dd46e1d48": {
     "company": "IMC Trading",
     "first_seen": "2026-08-10",
@@ -18353,12 +18485,6 @@
     "title": "New Grad 2027: Software Development - AI",
     "url": "https://go.vansh.nyc/NO"
   },
-  "7bc245e6d78c2992": {
-    "company": "Anduril",
-    "first_seen": "2026-08-04",
-    "title": "PLM Developer",
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5129680007?gh_jid=5129680007"
-  },
   "7bc3e75a4dcc707f": {
     "company": "WeRide",
     "first_seen": "2026-10-26",
@@ -18436,6 +18562,12 @@
     "first_seen": "2026-10-25",
     "title": "New Grad: Software Engineer",
     "url": "https://go.vansh.nyc/yL"
+  },
+  "7c67be47910a8fbd": {
+    "company": "TikTok",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer/Mobile Engineer New Grad - Ads Core Demonstration",
+    "url": "https://lifeattiktok.com/search/7668701834807101749"
   },
   "7c6e88ddde10664e": {
     "company": "Wellabe",
@@ -18520,12 +18652,6 @@
     "first_seen": "2026-10-06",
     "title": "Software Engineer",
     "url": "https://idtus.pinpointhq.com/en/postings/9afa5b50-f47e-4839-9653-5f66dd0090f0?ats=pinpointhq"
-  },
-  "7d3b3ce1c0ab1854": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Machine Learning Engineer Graduate - Commerce Ads - 2027 Start",
-    "url": "https://lifeattiktok.com/search/7669711968024430853"
   },
   "7d3cb194f0f4001a": {
     "company": "Optiver",
@@ -18904,6 +19030,12 @@
     "first_seen": "2026-11-01",
     "title": "New Grad 2027: Software Engineer, Transaction Platform",
     "url": "https://lifeattiktok.com/search/7668557209047894325"
+  },
+  "7ff04690c83ee761": {
+    "company": "GliaCell Technologies",
+    "first_seen": "2026-12-03",
+    "title": "Junior Java Software Engineer",
+    "url": "https://gliacelltechnologies.applytojob.com/apply/5LJjRwD5B9/Junior-Java-Software-Engineer"
   },
   "7ffa2a4c12867e43": {
     "company": "Allegro MicroSystems",
@@ -19373,6 +19505,12 @@
     "title": "Junior React Native / Expo Developer, AI-first",
     "url": "https://go.vansh.nyc/Im"
   },
+  "839f12bc08c5c08e": {
+    "company": "TikTok",
+    "first_seen": "2026-12-03",
+    "title": "Machine Learning Engineer New Grad - Trust and Safety",
+    "url": "https://lifeattiktok.com/search/7665991852209932597"
+  },
   "83a2f2c36f8283e8": {
     "company": "TikTok",
     "first_seen": "2026-11-01",
@@ -19546,12 +19684,6 @@
     "first_seen": "2026-10-26",
     "title": "Software Engineer, C++",
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5042843007?gh_jid=5042843007"
-  },
-  "84c30e756eed0c53": {
-    "company": "Robinhood",
-    "first_seen": "2026-08-04",
-    "title": "Software Developer, Kubernetes Compute",
-    "url": "https://boards.greenhouse.io/robinhood/jobs/7770009?t=gh_src=&gh_jid=7770009"
   },
   "84c9b1343a9c3a1b": {
     "company": "Amazon",
@@ -19943,6 +20075,12 @@
     "title": "Developer Cyber-Physical Systems New Grad",
     "url": "https://careers.jhuapl.edu/jobs/60022?icims=1"
   },
+  "87c09044b3e6e68f": {
+    "company": "Hottinger Brüel & Kjaer",
+    "first_seen": "2026-12-03",
+    "title": "Real-Time Software Engineer",
+    "url": "https://spectris.wd3.myworkdayjobs.com/en-US/HBK_Careers/job/Pompano-Beach/RedHawk-Software-Engineer_19123"
+  },
   "87c2d44642306138": {
     "company": "Qualtrics",
     "first_seen": "2026-11-02",
@@ -19954,12 +20092,6 @@
     "first_seen": "2026-10-30",
     "title": "Software Engineer - Applications - Real-Time",
     "url": "https://job-boards.greenhouse.io/trelliswaretechnologies-newgrads/jobs/4381984009"
-  },
-  "87d9fd15863c5346": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Machine Learning Engineer Graduate - Brand Ads",
-    "url": "https://lifeattiktok.com/search/7668663594419374341"
   },
   "87e4acfb13d14f3c": {
     "company": "DRW",
@@ -20086,6 +20218,12 @@
     "first_seen": "2026-10-14",
     "title": "Software Developer Graduate - AI Proficient",
     "url": "https://aveva.wd3.myworkdayjobs.com/en-US/AVEVA_careers/job/Lake-Forest-California-United-States-of-America/Software-Developer-Graduate--AI-Proficient--USA_R014947"
+  },
+  "88a165603abc2995": {
+    "company": "TikTok",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer New Grad - Business Integrity",
+    "url": "https://lifeattiktok.com/search/7668592494649690421"
   },
   "88b0251012e9989b": {
     "company": "CDM Smith",
@@ -20242,12 +20380,6 @@
     "first_seen": "2026-10-14",
     "title": "Order Room Trading Support, Assistant Vice President",
     "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/Alpharetta-Georgia-United-States-of-America/Order-Room-ETF-Trading-Support--Assistant-Vice-President_JR042535"
-  },
-  "89b828ccfd3ea3e3": {
-    "company": "Samsara",
-    "first_seen": "2026-08-04",
-    "title": "Technical Recruiter, Software Engineering",
-    "url": "https://www.samsara.com/company/careers/roles/8054239?gh_jid=8054239"
   },
   "89c083878416379e": {
     "company": "Anduril",
@@ -21035,12 +21167,6 @@
     "title": "New Grad 2027: Software Developer, Application Development",
     "url": "https://go.vansh.nyc/Br"
   },
-  "8f75c8a9425db38b": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Backend Software Engineer Graduate - Global E-commerce",
-    "url": "https://lifeattiktok.com/search/7668827379083823413"
-  },
   "8f78afdb184075d9": {
     "company": "R1 RCM",
     "first_seen": "2026-10-09",
@@ -21413,6 +21539,12 @@
     "title": "Web Interface Software Engineer",
     "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Los-Angeles-CA/Web-Interface-Software-Engineer_R70910"
   },
+  "91b194d9e727beda": {
+    "company": "EAi Technologies",
+    "first_seen": "2026-12-03",
+    "title": "Entry Level .NET Software Developer",
+    "url": "https://eaiti.applytojob.com/apply/9RStfnAuq4/Entry-Level-NET-Software-Developer"
+  },
   "91b8c29523a5da1f": {
     "company": "Notion",
     "first_seen": "2026-09-16",
@@ -21454,6 +21586,12 @@
     "first_seen": "2026-09-01",
     "title": "Graduate Algorithmic Trader",
     "url": "https://jobs.lever.co/wintermute-trading/d962dc39-8839-4e13-a37a-baba49e52b44/apply"
+  },
+  "91e63d90322644f5": {
+    "company": "Capital One",
+    "first_seen": "2026-12-03",
+    "title": "Full-stack Engineer 4",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1006732-1"
   },
   "91e6b1c1ab79d267": {
     "company": "Cambridge Mobile Telematics",
@@ -21521,11 +21659,11 @@
     "title": "Forward Deployed Software Engineer - US Government",
     "url": "https://jobs.lever.co/palantir/e82b696e-a085-4bbf-8bcb-6d2c4f8cf2f7"
   },
-  "924192f5bbeec0c3": {
-    "company": "SimpliSafe",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer 1 - User Systems",
-    "url": "https://job-boards.greenhouse.io/simplisafe/jobs/8095181"
+  "923ad703068ae739": {
+    "company": "Microsoft",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393556932425"
   },
   "925613bf82b726e0": {
     "company": "Shield AI",
@@ -21892,12 +22030,6 @@
     "first_seen": "2026-11-14",
     "title": "New Grad 2027: Systems Engineer",
     "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2440211"
-  },
-  "94b77264a543c099": {
-    "company": "OpenAI",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer, Monetization Data Platform",
-    "url": "https://jobs.ashbyhq.com/openai/d2aad13c-6ed0-4905-ae12-8ea2397b190c"
   },
   "94bc61a07ff377d1": {
     "company": "ByteDance",
@@ -22319,6 +22451,12 @@
     "title": "Software Engineer 1 - Frontend - AI Platform",
     "url": "https://jobs.ashbyhq.com/whoop/b9dc032d-3fd9-4da4-ba2d-175d17bfaf80/application?embed=true"
   },
+  "975b7989335a0d1b": {
+    "company": "TikTok",
+    "first_seen": "2026-12-03",
+    "title": "Machine Learning Engineer Graduate - Ads Delivery",
+    "url": "https://lifeattiktok.com/search/7668660365135808821"
+  },
   "975be2411a34f799": {
     "company": "SpaceX",
     "first_seen": "2026-10-22",
@@ -22649,6 +22787,12 @@
     "title": "New Grad 2027: Software Developer",
     "url": "https://go.vansh.nyc/Ph"
   },
+  "991a0f3f7e88cdc5": {
+    "company": "Garmin",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer 1",
+    "url": "https://careers.garmin.com/jobs/23237?icims=1&lang=en-us"
+  },
   "991d98f1d592c5c4": {
     "company": "Pismo",
     "first_seen": "2026-11-24",
@@ -22816,6 +22960,12 @@
     "first_seen": "2026-10-26",
     "title": "New Grad 2027: Systems & Software Engineer, Multi-Domain Mission Planning Development",
     "url": "https://go.vansh.nyc/NQ"
+  },
+  "9a655f02a4067e6b": {
+    "company": "TikTok",
+    "first_seen": "2026-12-03",
+    "title": "Machine Learning Engineer New Grad - Search Quality",
+    "url": "https://lifeattiktok.com/search/7665793152026740997"
   },
   "9a6fd30be0bf8c1a": {
     "company": "RTX",
@@ -23753,6 +23903,12 @@
     "title": "Software Engineer",
     "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---USA---CA---Headquarters/Software-Engineer_JR-013401"
   },
+  "a1810d7546143057": {
+    "company": "Microsoft",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557113257"
+  },
   "a18396916b7d3e36": {
     "company": "Anduril",
     "first_seen": "2026-10-28",
@@ -23783,12 +23939,6 @@
     "title": "Application Software Engineer",
     "url": "https://boards.greenhouse.io/spacex/jobs/8611118002?gh_jid=8611118002"
   },
-  "a1b28880448a193a": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Machine Learning Engineer Graduate - Monetization Technology-Ads Core Global",
-    "url": "https://lifeattiktok.com/search/7668809845088504117"
-  },
   "a1b73105af70e6dd": {
     "company": "Nuro",
     "first_seen": "2026-10-05",
@@ -23800,12 +23950,6 @@
     "first_seen": "2026-10-26",
     "title": "Software Engineering MTS",
     "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Texas---Dallas/Software-Engineering-MTS_JR364682-1"
-  },
-  "a1d26ae24b20addf": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Graduate Machine Learning Engineer",
-    "url": "https://lifeattiktok.com/search/7669702699627661573"
   },
   "a1d576e81f6676bc": {
     "company": "Palantir",
@@ -24095,6 +24239,12 @@
     "title": "Systems Engineer 1 - Security and Electronic Systems",
     "url": "https://careers.mcdean.com/jobs/32623?icims=1"
   },
+  "a39dce450267954d": {
+    "company": "NVIDIA",
+    "first_seen": "2026-12-03",
+    "title": "Backend Compiler Engineer",
+    "url": "https://jobs.nvidia.com/careers/job/893396325243"
+  },
   "a3a00a94b623f19e": {
     "company": "Amazon",
     "first_seen": "2026-11-05",
@@ -24136,6 +24286,12 @@
     "first_seen": "2026-11-15",
     "title": "Full Stack Software Engineer (Starlink)",
     "url": "https://boards.greenhouse.io/spacex/jobs/8943586002?gh_jid=8943586002"
+  },
+  "a3c6e84d9449de05": {
+    "company": "eBay",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer 2 - Search Backend",
+    "url": "https://ebay.wd5.myworkdayjobs.com/apply/job/New-York-City/Software-Engineer-2--Search-Backend_R0077548"
   },
   "a3e7340c474c1d00": {
     "company": "Sierra Space",
@@ -24208,6 +24364,12 @@
     "first_seen": "2026-11-06",
     "title": "Software Engineer, Satellite Command and Control",
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5179761007?gh_jid=5179761007"
+  },
+  "a46989f3279ff179": {
+    "company": "TikTok",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer New Grad - Ads Signal & Measurement",
+    "url": "https://lifeattiktok.com/search/7668724383120804149"
   },
   "a4724db85370bb2e": {
     "company": "Dunn Solutions Group",
@@ -24466,6 +24628,12 @@
     "first_seen": "2026-08-12",
     "title": "Software Engineering MTS - Full-Stack/Agentic AI Engineer",
     "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Software-Engineering-MTS---Full-Stack-Agentic-AI-Engineer_JR355789"
+  },
+  "a5cb79f6db90775c": {
+    "company": "NVIDIA",
+    "first_seen": "2026-12-03",
+    "title": "Backend Compiler Engineer",
+    "url": "https://jobs.nvidia.com/careers/job/893396325243"
   },
   "a5dcba94984bd71b": {
     "company": "Boerboel",
@@ -25043,12 +25211,6 @@
     "title": "Flight Software Engineer 1 New Grad",
     "url": "https://job-boards.greenhouse.io/trueanomalyinc/jobs/5221572007"
   },
-  "a9f67ae875b080b8": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "AI Effects Workflow Software Engineer Graduate - Agentic Creation Effect House",
-    "url": "https://lifeattiktok.com/search/7669905277419948293"
-  },
   "aa0add247cbad7ba": {
     "company": "Anduril",
     "first_seen": "2026-10-26",
@@ -25271,12 +25433,6 @@
     "title": "New Grad 2027: Engineer I, Embedded Software Engineer",
     "url": "https://go.vansh.nyc/PL"
   },
-  "ab6337ba99f2ec27": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Graduate Software Engineer - Global Live",
-    "url": "https://lifeattiktok.com/search/7668845522007722245"
-  },
   "ab75dafa3503579e": {
     "company": "Palantir",
     "first_seen": "2026-10-23",
@@ -25295,11 +25451,23 @@
     "title": "HVAC Programmer Level 4/5 (Starbase)",
     "url": "https://boards.greenhouse.io/spacex/jobs/8927762002?gh_jid=8927762002"
   },
+  "abb5370a6b784402": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer (Starlink Aviation)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8968043002?gh_jid=8968043002"
+  },
   "abbe371cbbbc6fa2": {
     "company": "Ciena",
     "first_seen": "2026-10-26",
     "title": "WaveLogic Software Developer",
     "url": "https://go.vansh.nyc/Nk"
+  },
+  "abc0749aa6793817": {
+    "company": "ByteDance",
+    "first_seen": "2026-12-03",
+    "title": "Artificial Intelligence Software Engineer - Development Infrastructure",
+    "url": "https://jobs.bytedance.com/en/position/7667901772678302005/detail"
   },
   "abc5d394c1dafca9": {
     "company": "SpaceX",
@@ -25390,6 +25558,12 @@
     "first_seen": "2026-11-24",
     "title": "SWE Fellow - Human Frontier Collective",
     "url": "https://job-boards.greenhouse.io/scaleai/jobs/4689947005"
+  },
+  "ac9ad50429a99180": {
+    "company": "TikTok",
+    "first_seen": "2026-12-03",
+    "title": "Machine Learning Engineer Graduate - Ads Targeting",
+    "url": "https://lifeattiktok.com/search/7668629846058223877"
   },
   "acaa378f39e320cf": {
     "company": "TikTok",
@@ -25667,6 +25841,12 @@
     "title": "Flight Control Software Engineer 1",
     "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-193--1120-Collins-Rd-NE--BLDG193/Flight-Control-Software-Engineer-I--Onsite-_01871038"
   },
+  "ae3cca6cfa59b45f": {
+    "company": "Riverside Research",
+    "first_seen": "2026-12-03",
+    "title": "Junior Software Engineer",
+    "url": "https://careers-riversideresearch.icims.com/jobs/4727/job?mobile=true&needsRedirect=false"
+  },
   "ae4d2e08885b5380": {
     "company": "CACI",
     "first_seen": "2026-09-09",
@@ -25823,12 +26003,6 @@
     "title": "Full Stack Software Engineer (Starshield)",
     "url": "https://boards.greenhouse.io/spacex/jobs/8610872002?gh_jid=8610872002"
   },
-  "af803855965e83a5": {
-    "company": "SpaceX",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer, AI Satellites (Starmind)",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8676015002?gh_jid=8676015002"
-  },
   "af89606097133c0a": {
     "company": "Chewy",
     "first_seen": "2026-09-01",
@@ -25955,6 +26129,12 @@
     "title": "Full-Stack Engineer 4 (Python, AWS, AI) (Cloud Operations Resilience Engineering)",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--Python--AWS--AI---Cloud-Operations-Resilience-Engineering-_R1003966-1"
   },
+  "b080a39625bb2663": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer (Starlink Enterprise Products)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8968037002?gh_jid=8968037002"
+  },
   "b08c2beadd2ea3fe": {
     "company": "Pennsylvania State University",
     "first_seen": "2026-10-04",
@@ -26033,6 +26213,12 @@
     "title": "Software Engineer (Master's)",
     "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Engineer_2642339-1"
   },
+  "b110bc3eb5b0a3c9": {
+    "company": "Anduril",
+    "first_seen": "2026-12-03",
+    "title": "Mission Software Engineer, Intelligence Systems",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5312030007?gh_jid=5312030007"
+  },
   "b11b5da7758c0329": {
     "company": "Ellipsis Labs",
     "first_seen": "2026-08-20",
@@ -26080,6 +26266,12 @@
     "first_seen": "2026-10-17",
     "title": "Systems Engineer",
     "url": "https://apply.workable.com/avalore/j/D96DEC462B/apply"
+  },
+  "b181b9d711f4d30e": {
+    "company": "Quora",
+    "first_seen": "2026-12-03",
+    "title": "New Grad: Full Stack Software Engineer",
+    "url": "https://jobs.ashbyhq.com/quora/5494e6a1-a973-46af-b9f3-57208eb91b52"
   },
   "b1834f5f48c71664": {
     "company": "Integrated Biosciences",
@@ -26579,12 +26771,6 @@
     "title": "Software Engineer 1 - Aircraft Interiors",
     "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-NC-WINSTON-SALEM-175--175-Oak-Plaza-Blvd--BLDG-175/Software-Engineer-I---Aircraft-Interiors_01867177"
   },
-  "b56162015aa07298": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Machine Learning Engineer Graduate - App Ads and Gaming",
-    "url": "https://lifeattiktok.com/search/7669709290431236357"
-  },
   "b5660f4a2589d2ae": {
     "company": "Capital One",
     "first_seen": "2026-09-29",
@@ -26777,6 +26963,12 @@
     "title": "Software Engineer-1",
     "url": "https://www.coinbase.com/careers/positions/8278991?gh_jid=8278991"
   },
+  "b66c52643b9364e4": {
+    "company": "TikTok",
+    "first_seen": "2026-12-03",
+    "title": "Machine Learning Engineer Graduate - Monetization Technology - Ads Core Global",
+    "url": "https://lifeattiktok.com/search/7668675484492597557"
+  },
   "b6846e18f20ccfa3": {
     "company": "Palo Alto Networks",
     "first_seen": "2026-10-23",
@@ -26939,12 +27131,6 @@
     "title": "Software Engineer 1 - Backend - Streaming Infra",
     "url": "https://job-boards.greenhouse.io/affirm/jobs/8201471003"
   },
-  "b76c22ba3a7231a9": {
-    "company": "Visa",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer - Corporate GenAI",
-    "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Bellevue-WA/Software-Engineer---Corporate-GenAI_REF085070W"
-  },
   "b76d8cc2c5bb2ec7": {
     "company": "OpenAI",
     "first_seen": "2026-08-07",
@@ -26974,6 +27160,12 @@
     "first_seen": "2026-10-06",
     "title": "Full-stack Engineer 5",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-5--Sr-Manager-IC-_R1001484-1"
+  },
+  "b78f6f5850266aa5": {
+    "company": "Robinhood",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer, Agentic Trading",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8406591?t=gh_src=&gh_jid=8406591"
   },
   "b7914d34be2d6b0e": {
     "company": "Anduril",
@@ -27575,6 +27767,12 @@
     "title": "Graduate Systems Engineer",
     "url": "https://job-boards.greenhouse.io/graphcore/jobs/8842006002"
   },
+  "bb986a812472c8c1": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer, Backend (C/C++)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8672397002?gh_jid=8672397002"
+  },
   "bb9a6d248a8b6a2d": {
     "company": "SingleStore",
     "first_seen": "2026-09-22",
@@ -27724,6 +27922,12 @@
     "first_seen": "2026-10-29",
     "title": "Machine Learning Infrastructure Engineer",
     "url": "https://apply.workable.com/raydar/j/6083239DEE"
+  },
+  "bca163e63fadea79": {
+    "company": "Peterson Technologies",
+    "first_seen": "2026-12-03",
+    "title": "Junior Software Engineer",
+    "url": "https://petersontechnologies.applytojob.com/apply/ma86Yof82u/Junior-Software-Engineer"
   },
   "bcad503a1149325a": {
     "company": "Carvana",
@@ -28241,6 +28445,12 @@
     "title": "Software/Developer Engineer 1",
     "url": "https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-IN-INDIANAPOLIS-206--3939-Priority-Way-S-Dr--PRIORITY-BLDG-6/Software-Developer-Engineer-I--Onsite-_01879932"
   },
+  "bf932dbdd690a1a1": {
+    "company": "NVIDIA",
+    "first_seen": "2026-12-03",
+    "title": "Backend Compiler Engineer New Grad",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Backend-Compiler-Engineer---New-College-Grad-2026_JR2021242"
+  },
   "bfbf2e8f05b22898": {
     "company": "Capital One",
     "first_seen": "2026-09-22",
@@ -28325,6 +28535,12 @@
     "title": "New Grad 2027: Machine Learning Engineer (E-Commerce Recommendation/Search Alliance)",
     "url": "https://lifeattiktok.com/search/7669910326745434421"
   },
+  "c022e1a48f9abf4c": {
+    "company": "Salesforce",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineering PMTS",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Software-Engineering-PMTS_JR369978"
+  },
   "c026e314183cebc5": {
     "company": "ByteDance",
     "first_seen": "2026-11-01",
@@ -28396,12 +28612,6 @@
     "first_seen": "2026-08-07",
     "title": "Backend Software Engineer Graduate - Data Lifecycle Management",
     "url": "https://lifeattiktok.com/search/7670391173613160757"
-  },
-  "c09abbf264913a3a": {
-    "company": "Anduril",
-    "first_seen": "2026-08-04",
-    "title": "Scientific Software Engineer",
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5203050007?gh_jid=5203050007"
   },
   "c0abc759d00a2f71": {
     "company": "Booz Allen",
@@ -29123,6 +29333,12 @@
     "title": "Systems/Software Engineer I",
     "url": "https://go.vansh.nyc/Lg"
   },
+  "c4d57ed7c90481ae": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer (Starlink High-Throughput Networking)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8968048002?gh_jid=8968048002"
+  },
   "c4d6e41bb3e50ae6": {
     "company": "Hewlett Packard Enterprise",
     "first_seen": "2026-11-28",
@@ -29507,6 +29723,12 @@
     "title": "New Grad 2027: Backend Software Engineer, Emerging Products & AI Safety",
     "url": "https://lifeattiktok.com/search/7663036952090347829"
   },
+  "c75d672e5bf0d761": {
+    "company": "ByteDance",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer AI Agent Infrastructure - Security Engineering",
+    "url": "https://jobs.bytedance.com/en/position/7667976924430633269/detail"
+  },
   "c760057ec88cb203": {
     "company": "Brain Co.",
     "first_seen": "2026-10-23",
@@ -29626,12 +29848,6 @@
     "first_seen": "2026-09-10",
     "title": "Software Engineer - Multiple Teams",
     "url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Reston-VA/R-D-Engineer--Software-Engineer_REQ_0000081569-2"
-  },
-  "c88b561172dd8a6a": {
-    "company": "Palantir",
-    "first_seen": "2026-08-04",
-    "title": "Platform Engineer - Identity Infrastructure",
-    "url": "https://jobs.lever.co/palantir/cf08f44c-bf75-45ed-9fab-f4836e51013e"
   },
   "c88e33592cede362": {
     "company": "OpenAI",
@@ -29758,6 +29974,12 @@
     "first_seen": "2026-11-04",
     "title": "Software Engineer, Privy",
     "url": "https://stripe.com/jobs/search?gh_jid=7235875"
+  },
+  "c94bad3092309c3a": {
+    "company": "TikTok",
+    "first_seen": "2026-12-03",
+    "title": "Backend Software Engineer New Grad - Trust & Safety",
+    "url": "https://lifeattiktok.com/search/7665994926887291189"
   },
   "c964a9f9154b7862": {
     "company": "Shield AI",
@@ -30161,6 +30383,12 @@
     "title": "Robotics & Autonomous Systems Engineer - Tailored Autonomous Systems",
     "url": "https://careers.jhuapl.edu/jobs/59984?icims=1"
   },
+  "cc673a83a0990fb4": {
+    "company": "Red Arch Solutions",
+    "first_seen": "2026-12-03",
+    "title": "Junior Software Engineer",
+    "url": "https://redarchsolutions.applytojob.com/apply/KZg5LYn5Os/Jr-Software-Engineer"
+  },
   "cc794ccc67464589": {
     "company": "RTX",
     "first_seen": "2026-10-04",
@@ -30484,12 +30712,6 @@
     "first_seen": "2026-11-01",
     "title": "New Grad 2027: Machine Learning Engineer, Search-Basic Ranking",
     "url": "https://lifeattiktok.com/search/7667344113001384197"
-  },
-  "cf0b3e56cd7a5796": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Machine Learning Engineer Graduate - Tiktok Content Ecology",
-    "url": "https://lifeattiktok.com/search/7668838052657678597"
   },
   "cf212fe4b84f5c2d": {
     "company": "Huntington Ingalls Industries",
@@ -31031,6 +31253,12 @@
     "title": "Software Engineer I, Fullstack (Search)",
     "url": "https://job-boards.greenhouse.io/affirm/jobs/8017340003"
   },
+  "d2d4cdbe1e76f9cd": {
+    "company": "TikTok",
+    "first_seen": "2026-12-03",
+    "title": "Backend Software Engineer New Grad - Emerging Products & AI Safety",
+    "url": "https://lifeattiktok.com/search/7663036952090347829"
+  },
   "d2dfc1657f872303": {
     "company": "Clark",
     "first_seen": "2026-10-09",
@@ -31067,6 +31295,12 @@
     "title": "Junior Quantitative Developer & Strategist",
     "url": "https://job-boards.greenhouse.io/akunacapitaloci/jobs/8065049"
   },
+  "d306807afbbba76c": {
+    "company": "HarmonyTech",
+    "first_seen": "2026-12-03",
+    "title": "Junior Software Developer - .NET",
+    "url": "https://harmonytech.applytojob.com/apply/uhDb8hMR9P/Junior-Software-Developer-NET"
+  },
   "d3109365b9cdf083": {
     "company": "GlobalFoundries",
     "first_seen": "2026-08-20",
@@ -31096,6 +31330,12 @@
     "first_seen": "2026-09-17",
     "title": "Web Application Developer",
     "url": "https://cai.wd5.myworkdayjobs.com/computer_aid/job/OK-CLIENT-STATE/Web-Application-Developer_R8570"
+  },
+  "d349c72fb24775e5": {
+    "company": "Capital One",
+    "first_seen": "2026-12-03",
+    "title": "Full-stack Engineer 4",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1006450-1"
   },
   "d34dbc99a419fe52": {
     "company": "Wells Fargo",
@@ -31228,6 +31468,12 @@
     "first_seen": "2026-11-02",
     "title": "Software Engineer - Applied AI, Defense Applications",
     "url": "https://jobs.lever.co/palantir/ca222ecd-b659-4e3e-aee5-d85655c7bbc8"
+  },
+  "d41fa20b89c3e9a7": {
+    "company": "TikTok",
+    "first_seen": "2026-12-03",
+    "title": "Backend Software Engineer Graduate - Business Governance",
+    "url": "https://lifeattiktok.com/search/7663042453461600517"
   },
   "d4222fdb354dd3f3": {
     "company": "RTX",
@@ -32513,12 +32759,6 @@
     "title": "Software Engineer Embedded Systems I",
     "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Software-Engineer-Embedded-Systems-I--Full-Time----United-States_2024231-1"
   },
-  "dbf453745f8e232a": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Machine Learning Engineer Graduate - Performance Monetization",
-    "url": "https://lifeattiktok.com/search/7669691057987520773"
-  },
   "dbffe8c713d9c087": {
     "company": "RTX",
     "first_seen": "2026-10-13",
@@ -32572,6 +32812,12 @@
     "first_seen": "2026-09-10",
     "title": "Software Engineer",
     "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017860"
+  },
+  "dc433f4afadb5178": {
+    "company": "Cummins",
+    "first_seen": "2026-12-03",
+    "title": "Electronic Systems Engineer - Software",
+    "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2434901"
   },
   "dc53d5ead4f76eec": {
     "company": "TikTok",
@@ -33083,12 +33329,6 @@
     "title": "Embedded Software Engineer",
     "url": "https://vantive.wd108.myworkdayjobs.com/Vantive/job/Plymouth-Minnesota/Embedded-Software-Engineer--hybrid-_JR-198138-1"
   },
-  "e0b0210eb0941798": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer New Grad",
-    "url": "https://lifeattiktok.com/search/7668701361741007109"
-  },
   "e0b189491b80021d": {
     "company": "Perpay",
     "first_seen": "2026-10-26",
@@ -33227,6 +33467,12 @@
     "title": "Full-stack Engineer 4, Agentic Orchestration",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Full-stack-Engineer-4--Agentic-Orchestration_R1002473-1"
   },
+  "e18dc7c5cb222a3f": {
+    "company": "Quora",
+    "first_seen": "2026-12-03",
+    "title": "New Grad: Full Stack Software Engineer",
+    "url": "https://jobs.ashbyhq.com/quora/5494e6a1-a973-46af-b9f3-57208eb91b52"
+  },
   "e1ad46e2048bc291": {
     "company": "Anduril",
     "first_seen": "2026-10-14",
@@ -33334,12 +33580,6 @@
     "first_seen": "2026-11-29",
     "title": "Application Software Engineer, Applied AI",
     "url": "https://boards.greenhouse.io/spacex/jobs/8658738002?gh_jid=8658738002"
-  },
-  "e2a031789cd0b501": {
-    "company": "NVIDIA",
-    "first_seen": "2026-08-04",
-    "title": "Systems Software Engineer - New College Grad 2026",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-OR-Hillsboro/Systems-Software-Engineer---New-College-Grad-2026_JR2017083"
   },
   "e2a2d894f571817e": {
     "company": "Barrios",
@@ -33508,6 +33748,12 @@
     "first_seen": "2026-11-10",
     "title": "Equity Derivatives Pricing Platform Engineer",
     "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Equity-Derivatives-Pricing-Platform-Engineer_PT-JR046069"
+  },
+  "e423aaf06c9a7fc6": {
+    "company": "TikTok",
+    "first_seen": "2026-12-03",
+    "title": "Machine Learning Engineer Graduate - Data Search Basic Ranking",
+    "url": "https://lifeattiktok.com/search/7667344111675246901"
   },
   "e4282e83edf81ce1": {
     "company": "Capital One",
@@ -33929,6 +34175,12 @@
     "title": "Software Engineer, Sentry Software (Manufacturing)",
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5290232007?gh_jid=5290232007"
   },
+  "e72316870a2963fe": {
+    "company": "TikTok",
+    "first_seen": "2026-12-03",
+    "title": "Machine Learning Engineer Graduate - Monetization Technology - Ads Core Global",
+    "url": "https://lifeattiktok.com/search/7668592348941273349"
+  },
   "e743920fc87b9bc8": {
     "company": "TikTok",
     "first_seen": "2026-11-01",
@@ -34048,12 +34300,6 @@
     "first_seen": "2026-08-05",
     "title": "Machine Learning Engineer - Machine Learning Engineering",
     "url": "https://qualcomm.eightfold.ai/careers/job/446717859953"
-  },
-  "e7f770dbcd14fe8b": {
-    "company": "Leidos",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer - C++",
-    "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Tewksbury-MA/Software-Engineer--C--_R-00188633"
   },
   "e80bbf957863d0ef": {
     "company": "Stripe",
@@ -34199,12 +34445,6 @@
     "title": "Junior Machine Learning Engineer - ML - Developer",
     "url": "https://jobs.lever.co/runlaminar/827f30da-67cd-4274-91e7-87fb12019a23/apply"
   },
-  "e90363c4e0ccac45": {
-    "company": "OpenAI",
-    "first_seen": "2026-08-04",
-    "title": "Full-Stack Engineer, ChatGPT Education  & Learning",
-    "url": "https://jobs.ashbyhq.com/openai/ef828b89-41ed-4cde-96a9-94ffe5770d4c"
-  },
   "e903a8a9ced45a32": {
     "company": "Virtu Financial",
     "first_seen": "2026-10-26",
@@ -34228,12 +34468,6 @@
     "first_seen": "2026-10-25",
     "title": "Kernel Software Engineer",
     "url": "https://go.vansh.nyc/qW"
-  },
-  "e91243f3bac98b5e": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Mobile Software Engineer Graduate - Global E-commerce",
-    "url": "https://lifeattiktok.com/search/7668831181590513925"
   },
   "e91c06c91b35069f": {
     "company": "Brex",
@@ -34637,12 +34871,6 @@
     "title": "Machine Learning Engineer, Tesla Insurance",
     "url": "https://go.vansh.nyc/wZ"
   },
-  "eb8fcdf231daba17": {
-    "company": "TransMarket Group",
-    "first_seen": "2026-08-04",
-    "title": "Junior Algorithmic Trader",
-    "url": "https://job-boards.greenhouse.io/transmarketgroup/jobs/5151575007?gh_jid=5151575007"
-  },
   "eb924754d74d3db8": {
     "company": "Capital One",
     "first_seen": "2026-11-06",
@@ -34925,6 +35153,12 @@
     "title": "Full Stack Software Engineer (Starlink)",
     "url": "https://boards.greenhouse.io/spacex/jobs/8501225002?gh_jid=8501225002"
   },
+  "ed3e8493d63f7bbc": {
+    "company": "TikTok",
+    "first_seen": "2026-12-03",
+    "title": "Backend Software Engineer - Machine Moderation Platform",
+    "url": "https://lifeattiktok.com/search/7663036950303050037"
+  },
   "ed45af5fc5e89332": {
     "company": "RTX",
     "first_seen": "2026-10-04",
@@ -34991,12 +35225,6 @@
     "title": "Full-stack Engineer 4",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1001783-1"
   },
-  "edb07d74543c0531": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Frontend Software Engineer New Grad - Ads Interface",
-    "url": "https://lifeattiktok.com/search/7668569995571726597"
-  },
   "edbfd97bae0429a4": {
     "company": "KLA Corporation",
     "first_seen": "2026-10-14",
@@ -35038,12 +35266,6 @@
     "first_seen": "2026-10-09",
     "title": "Software Engineer 1",
     "url": "https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/Software-Engineer-I_R0031014"
-  },
-  "edfd393aaf0d1704": {
-    "company": "OpenAI",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer, Monetization Data Systems",
-    "url": "https://jobs.ashbyhq.com/openai/d2aad13c-6ed0-4905-ae12-8ea2397b190c"
   },
   "ee0303635eb9a28c": {
     "company": "Cincinnati Children’s",
@@ -35249,12 +35471,6 @@
     "title": "Software Test Engineer - On-Device AI / Generative AI - Software Engineering",
     "url": "https://qualcomm.eightfold.ai/careers/job/446720269272"
   },
-  "ef60bde79404cd43": {
-    "company": "Airbnb",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer, Infrastructure ",
-    "url": "https://careers.airbnb.com/positions/8037090?gh_jid=8037090"
-  },
   "ef664ead193306b5": {
     "company": "Capital One",
     "first_seen": "2026-09-21",
@@ -35368,12 +35584,6 @@
     "first_seen": "2026-09-03",
     "title": "Robot Programmer Trainee",
     "url": "https://gabletek.applytojob.com/apply/BdIhyxeHwy/Robot-Programmer-Trainee-No-Experience-Needed"
-  },
-  "f02f6a5ed34fbcd1": {
-    "company": "Palantir",
-    "first_seen": "2026-08-04",
-    "title": "Platform Engineer - Identity Infrastructure",
-    "url": "https://jobs.lever.co/palantir/a80afc2b-2564-4a98-84c2-34cdcc0402df"
   },
   "f0359fc75de72d01": {
     "company": "RTX",
@@ -35632,12 +35842,6 @@
     "first_seen": "2026-10-26",
     "title": "Software Engineer, Full Stack (People Innovation)",
     "url": "https://jobs.ashbyhq.com/openai/d4780eac-03ad-4dae-861f-99af22b4287e"
-  },
-  "f27c1e81f0fd947b": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Graduate Software Engineer",
-    "url": "https://lifeattiktok.com/search/7668566347702569269"
   },
   "f284719c4ebc7bf0": {
     "company": "Aurelian",
@@ -35939,12 +36143,6 @@
     "title": "Entry Level Software Engineer",
     "url": "https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Atlanta-GA/Entry-Level-Software-Engineer---Atlanta--GA_R202680858-1"
   },
-  "f4370e1e140bdb59": {
-    "company": "Apple",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer - Front-end",
-    "url": "https://jobs.apple.com/en-us/details/200660851"
-  },
   "f44cc1738f41dee4": {
     "company": "Capital One",
     "first_seen": "2026-10-26",
@@ -35956,6 +36154,12 @@
     "first_seen": "2026-09-04",
     "title": "Software Engineer New Grad - Software",
     "url": "https://boards.greenhouse.io/spacex/jobs/8729121002"
+  },
+  "f44fc017c1394eaa": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer (Starlink Transit)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8968045002?gh_jid=8968045002"
   },
   "f45ed2b3c70fe81b": {
     "company": "General Dynamics Mission Systems",
@@ -36046,6 +36250,12 @@
     "first_seen": "2026-09-27",
     "title": "Full-stack Engineer 4 - Intelligent Foundations and Experiences (IFX)",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Full-stack-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1001578-1"
+  },
+  "f503855831658ccf": {
+    "company": "Kairos Power",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer - Modeling and Simulation",
+    "url": "https://job-boards.greenhouse.io/kairospower/jobs/6240950004"
   },
   "f505bfc596e0fa29": {
     "company": "TikTok",
@@ -36497,6 +36707,12 @@
     "title": "Software Development Test Engineer (Starlink)",
     "url": "https://boards.greenhouse.io/spacex/jobs/8675233002?gh_jid=8675233002"
   },
+  "f802fcaf47b2cfd2": {
+    "company": "OpenAI",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer, Inference Services - Multicloud",
+    "url": "https://jobs.ashbyhq.com/openai/1fcff8ac-eb85-47f9-9206-62937dcb1f3b"
+  },
   "f812ad96451ba3b2": {
     "company": "Robinhood",
     "first_seen": "2026-10-29",
@@ -36538,6 +36754,12 @@
     "first_seen": "2026-11-05",
     "title": "Software Engineer Full Stack / Backend I",
     "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Austin-Texas-US/Software-Engineer-Full-Stack---Backend-I--Full-Time----United-States_2028784"
+  },
+  "f860d1c887e2a603": {
+    "company": "ByteDance",
+    "first_seen": "2026-12-03",
+    "title": "Test Software Engineer Graduate - Research and Development Middle Platform",
+    "url": "https://jobs.bytedance.com/en/position/7664894974764828981/detail"
   },
   "f861d67b7a0ecd21": {
     "company": "Cincinnati Children’s Hospital and Medical Center",
@@ -36682,12 +36904,6 @@
     "first_seen": "2026-10-25",
     "title": "Software Engineer, Machine Learning (Master's)",
     "url": "https://go.vansh.nyc/AX"
-  },
-  "f98dd2153cad81af": {
-    "company": "RTX",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer 1",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-FULLERTON-676--1801-Hughes-Dr--BLDG-676/Software-Engineer-I--Onsite-_01864064"
   },
   "f99277cc5d774bf6": {
     "company": "Anduril",
@@ -37115,6 +37331,12 @@
     "title": "New Grad: Cloud Platform Engineer",
     "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6224940004"
   },
+  "fc91137f65b9ae6f": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer - Starlink Enterprise Products",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8968037002"
+  },
   "fc9770eb11fd97ea": {
     "company": "Parallel Web Systems",
     "first_seen": "2026-11-26",
@@ -37421,12 +37643,6 @@
     "title": "Quantitative Sports Researcher (Master's)",
     "url": "https://careers-sig.icims.com/jobs/4454/job?mobile=true&needsRedirect=false"
   },
-  "fe513c58f36af6f8": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Graduate Software Engineer - Transaction Platform",
-    "url": "https://lifeattiktok.com/search/7668557209047894325"
-  },
   "fe5d948ae88a63c7": {
     "company": "PayPal",
     "first_seen": "2026-10-25",
@@ -37642,6 +37858,12 @@
     "first_seen": "2026-11-07",
     "title": "Backend Engineer | Accounts Receivable",
     "url": "https://jobs.ashbyhq.com/ramp/47a75895-24af-49b7-9858-1be0ec0e7c71"
+  },
+  "ffd77552e1ad68da": {
+    "company": "OpenAI",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer, Workload Validation",
+    "url": "https://jobs.ashbyhq.com/openai/e9cf36bb-7663-4dd7-a3a4-f18628bb4703"
   },
   "ffd7b872ed58f2af": {
     "company": "RTX",
