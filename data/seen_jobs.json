@@ -233,6 +233,12 @@
     "title": "Aarhus Networking event | IMC Trading ",
     "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4787218101"
   },
+  "0158ed5779f5b644": {
+    "company": "GRVTY",
+    "first_seen": "2026-12-09",
+    "title": "Junior Software Engineer",
+    "url": "https://job-boards.greenhouse.io/grvty/jobs/4540894009"
+  },
   "0161a61bdea9f04c": {
     "company": "Anduril",
     "first_seen": "2026-10-26",
@@ -430,12 +436,6 @@
     "first_seen": "2026-11-12",
     "title": " Software Engineer, Security, Cloud",
     "url": "https://jobs.ashbyhq.com/ramp/34413f8d-26bf-4bbc-8ade-eb309a0e2245"
-  },
-  "02be572729ff4853": {
-    "company": "Morgan Stanley",
-    "first_seen": "2026-08-10",
-    "title": "Mainframe CICS Systems Engineer",
-    "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/Alpharetta-Georgia-United-States-of-America/Mainframe-CICS-Systems-Engineer_PT-JR041713"
   },
   "02c0c31ee05255c1": {
     "company": "SpaceX",
@@ -1318,6 +1318,12 @@
     "first_seen": "2026-11-14",
     "title": "Software Engineer, Test Infrastructure (C/C++)",
     "url": "https://boards.greenhouse.io/spacex/jobs/8637049002?gh_jid=8637049002"
+  },
+  "089ac50f7f979a84": {
+    "company": "Wolters Kluwer",
+    "first_seen": "2026-12-09",
+    "title": "AI Software Engineer",
+    "url": "https://wk.wd3.myworkdayjobs.com/en-US/External/job/USA---Babylon-NY/AI-Software-Engineer_R0060906"
   },
   "08abcc5211a2cc12": {
     "company": "SpaceX",
@@ -3659,12 +3665,6 @@
     "title": "Software Development Engineer 1",
     "url": "https://nidec.wd1.myworkdayjobs.com/nidec/job/North-AmericaUSAIllinoisSt-Charles-IL/Software-Development-Engineer_R0017456"
   },
-  "190bee4d5144d2ef": {
-    "company": "ByteDance",
-    "first_seen": "2026-08-10",
-    "title": "Visual Generation & Multimodal Evaluation Machine Learning Engineer Graduate - Applied Machine Learning Ark",
-    "url": "https://jobs.bytedance.com/en/position/7671102043532462389/detail"
-  },
   "190d88ecadbe10dc": {
     "company": "Tesla",
     "first_seen": "2026-10-25",
@@ -3941,6 +3941,12 @@
     "title": "Forward Deployed Engineer - Software Engineer",
     "url": "https://jobs.ashbyhq.com/elevenlabs/2d0016e0-3cc2-4ec7-b164-bc2b83990fb6/application?embed=true"
   },
+  "1acc0cd9c4b056ef": {
+    "company": "Microsoft",
+    "first_seen": "2026-12-09",
+    "title": "Software Engineer",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557113820"
+  },
   "1ae3e8b12e1f7f1a": {
     "company": "Capital One",
     "first_seen": "2026-09-24",
@@ -4138,12 +4144,6 @@
     "first_seen": "2026-08-11",
     "title": "Avionics / Embedded Software Engineer 1 - Early Career",
     "url": "https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Avionics---Embedded-Software-Engineer-I---Early-Career--2026-Starts-_R70055"
-  },
-  "1bf7ccc7b3079b99": {
-    "company": "RTX",
-    "first_seen": "2026-08-10",
-    "title": "Software Engineer 1",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-MA-MARLBOROUGH-MA2--1001-Boston-Post-Rd--BLDG-2/Software-Engineer-I--Onsite-_01865154"
   },
   "1c0a5297898002d4": {
     "company": "RTX",
@@ -4384,6 +4384,12 @@
     "first_seen": "2026-11-21",
     "title": "Software Engineer 1 - Backend - Streaming Infra",
     "url": "https://job-boards.greenhouse.io/affirm/jobs/8201469003"
+  },
+  "1dc3ffcb88beac34": {
+    "company": "Capital One",
+    "first_seen": "2026-12-09",
+    "title": "Full Stack Engineer 4 (Global Payment Network)",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Riverwoods-IL/Full-Stack-Engineer-4--Global-Payment-Network-_R1007090-1"
   },
   "1dcb50e9cc6f5200": {
     "company": "AeroVironment",
@@ -5231,6 +5237,12 @@
     "title": "Quant Performance Engineer",
     "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4823836101"
   },
+  "23b889bb40b314cb": {
+    "company": "Dell Technologies",
+    "first_seen": "2026-12-09",
+    "title": "New Grad 2027: ISG Software Engineer 1",
+    "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/297772"
+  },
   "23bbbb95033d1fd6": {
     "company": "Peraton",
     "first_seen": "2026-08-21",
@@ -5434,12 +5446,6 @@
     "first_seen": "2026-10-26",
     "title": "New Grad 2027: Software Engineer I, Enterprise Technology Services",
     "url": "https://go.vansh.nyc/Of"
-  },
-  "24ff961bfc4e2af6": {
-    "company": "Notion",
-    "first_seen": "2026-08-10",
-    "title": "Software Engineer, Collections Infra",
-    "url": "https://jobs.ashbyhq.com/notion/ca74504a-9b91-4ce3-b0df-97919b46e749"
   },
   "250144021d2ef786": {
     "company": "Shield AI",
@@ -5777,6 +5783,12 @@
     "title": "New Grad 2027: Software Engineer, Ads Interface",
     "url": "https://lifeattiktok.com/search/7668855346857019701"
   },
+  "27f5a796008504db": {
+    "company": "Stripe",
+    "first_seen": "2026-12-09",
+    "title": "Software Engineer, Terminal Developer Productivity",
+    "url": "https://stripe.com/jobs/search?gh_jid=8318506"
+  },
   "27ffb3747d716f26": {
     "company": "RTX",
     "first_seen": "2026-09-30",
@@ -6113,6 +6125,12 @@
     "title": "Software Engineer (Starlink Community)",
     "url": "https://boards.greenhouse.io/spacex/jobs/8968047002?gh_jid=8968047002"
   },
+  "2a4a222fe09a7431": {
+    "company": "Capital One",
+    "first_seen": "2026-12-09",
+    "title": "Full-stack Engineer 4",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-stack-Engineer-4_R1006768-1"
+  },
   "2a4e8f7c8bbf4e7e": {
     "company": "CSI",
     "first_seen": "2026-11-10",
@@ -6172,12 +6190,6 @@
     "first_seen": "2026-09-21",
     "title": "Full-stack Engineer 5 - Shopping (Remote-Eligible)",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-5---Shopping--Remote-Eligible-_R1001313-1"
-  },
-  "2ac341073e8d0b7c": {
-    "company": "Anduril",
-    "first_seen": "2026-08-10",
-    "title": "Algorithm Developer, Battlespace Awareness",
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5207731007?gh_jid=5207731007"
   },
   "2acca59c9fe8bfb0": {
     "company": "Renaissance Technologies",
@@ -6406,6 +6418,12 @@
     "first_seen": "2026-11-06",
     "title": "IT Network Infrastructure Engineer, Outside Plant",
     "url": "https://boards.greenhouse.io/spacex/jobs/8932628002?gh_jid=8932628002"
+  },
+  "2cddac8e6cc98f2a": {
+    "company": "FanDuel",
+    "first_seen": "2026-12-09",
+    "title": "Software Engineer",
+    "url": "https://boards.greenhouse.io/embed/job_app?token=8430228"
   },
   "2cdf872e678c7644": {
     "company": "Trinzic",
@@ -9227,12 +9245,6 @@
     "title": "Embedded Software Engineer",
     "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Ohio-Beavercreek/Associate----Engineer-Embedded-Software_R10245875"
   },
-  "3e35c484e58ab156": {
-    "company": "Anduril",
-    "first_seen": "2026-08-10",
-    "title": "Software Engineer, Target Tracking",
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5207736007?gh_jid=5207736007"
-  },
   "3e3862d2e104778e": {
     "company": "Karman Industries",
     "first_seen": "2026-11-24",
@@ -10145,6 +10157,12 @@
     "title": "Software Engineer 1",
     "url": "https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/Software-Engineer-I--For-2026-Interns-Only-_R0031346"
   },
+  "43af002be4477749": {
+    "company": "RTX",
+    "first_seen": "2026-12-09",
+    "title": "Software Engineer 1",
+    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/Software-Engineer-I--Onsite-_01874693"
+  },
   "43b8f0e6118f9cea": {
     "company": "RTX",
     "first_seen": "2026-09-10",
@@ -10492,6 +10510,12 @@
     "first_seen": "2026-11-18",
     "title": "Full-stack Engineer 4",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1005203"
+  },
+  "462b221117c70be5": {
+    "company": "Booz Allen",
+    "first_seen": "2026-12-09",
+    "title": "Systems Engineer",
+    "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/University--Systems-Engineer_R0252176"
   },
   "462e1f9c7c2ba88a": {
     "company": "Anduril",
@@ -11266,6 +11290,12 @@
     "first_seen": "2026-10-09",
     "title": "Full-stack Engineer 4 (Python/AWS)",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-stack-Engineer-4--Python-AWS-_R1003312"
+  },
+  "4b0d0b4e9e94dae0": {
+    "company": "RTX",
+    "first_seen": "2026-12-09",
+    "title": "Software Engineer 1 - Mission Systems",
+    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-FULLERTON-675--1801-Hughes-Dr--BLDG-675/Software-Engineer-I--Mission-Systems--Onsite-_01893685"
   },
   "4b0d59856061aba4": {
     "company": "Viridien",
@@ -12119,6 +12149,12 @@
     "title": "Software Engineer 1",
     "url": "https://jobs.jobvite.com/laborie/job/oQOXAfwV?nl=1&nl=1&fr=false"
   },
+  "50abaa77a36a5bb2": {
+    "company": "Salesforce",
+    "first_seen": "2026-12-09",
+    "title": "Software Engineering SMTS",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Software-Engineering-SMTS_JR365279"
+  },
   "50ac4990be5f15a1": {
     "company": "Point72",
     "first_seen": "2026-10-25",
@@ -12274,12 +12310,6 @@
     "first_seen": "2026-08-21",
     "title": "Software Engineer, SONiC",
     "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Israel-Raanana/Software-Engineer--SONiC_JR2023435"
-  },
-  "51835528ccf33345": {
-    "company": "Palantir",
-    "first_seen": "2026-08-10",
-    "title": "Forward Deployed Software Engineer, New Grad - Commercial",
-    "url": "https://jobs.lever.co/palantir/341d5cae-a473-4813-9a6c-0f67fcc1b253"
   },
   "518c0fea4d763c50": {
     "company": "SpaceX",
@@ -12503,12 +12533,6 @@
     "title": "Software Engineer I",
     "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/Software-Engineer-I--Onsite-_01879214"
   },
-  "53097a59f204a405": {
-    "company": "Teledyne",
-    "first_seen": "2026-08-10",
-    "title": "Junior Software Engineer",
-    "url": "https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Huntsville-AL/Jr-Software-Engineer_REQ36188"
-  },
   "53187824d3cc8735": {
     "company": "TikTok",
     "first_seen": "2026-11-01",
@@ -12628,6 +12652,12 @@
     "first_seen": "2026-12-04",
     "title": "Software Developer 1",
     "url": "https://simventions.jibeapply.com/jobs/1769?icims=1&lang=en-us"
+  },
+  "53c0471fe73551c1": {
+    "company": "Capital One",
+    "first_seen": "2026-12-09",
+    "title": "Full-Stack Engineer 5 (Java, Python, Docker, AI) (Enterprise Platforms Technology)",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Full-Stack-Engineer-5--Java--Python--Docker--AI---Enterprise-Platforms-Technology-_R1001646-1"
   },
   "53c622100ade16fb": {
     "company": "TikTok",
@@ -13055,6 +13085,12 @@
     "title": "Systems Engineer - Workday HCM",
     "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Systems-Engineer---Workday-HCM_JR364388"
   },
+  "56e613421d4f5798": {
+    "company": "Dell Technologies",
+    "first_seen": "2026-12-09",
+    "title": "Software Engineer 1",
+    "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/297772"
+  },
   "56e9850b9b92e3d2": {
     "company": "Sierra Nevada Corporation",
     "first_seen": "2026-08-27",
@@ -13343,12 +13379,6 @@
     "title": "Software Engineer | UI Platform",
     "url": "https://www.jumptrading.com/hr/job?gh_jid=5500453"
   },
-  "589c1b47b04e841c": {
-    "company": "Anduril",
-    "first_seen": "2026-08-10",
-    "title": "Scientific Software Engineer",
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5207733007?gh_jid=5207733007"
-  },
   "58a058067b2b846a": {
     "company": "TikTok",
     "first_seen": "2026-12-03",
@@ -13576,6 +13606,12 @@
     "first_seen": "2026-11-01",
     "title": "New Grad 2027: Machine Learning Engineer, Ads Delivery",
     "url": "https://lifeattiktok.com/search/7668660365135808821"
+  },
+  "5a5613bbc6ccf0eb": {
+    "company": "Quantum Space",
+    "first_seen": "2026-12-09",
+    "title": "Flight Software Engineer 1",
+    "url": "https://job-boards.greenhouse.io/quantumspacellc/jobs/4538878009"
   },
   "5a56f6c1f4b0ab7d": {
     "company": "Nuro",
@@ -14033,6 +14069,12 @@
     "title": "Software Engineer 1",
     "url": "https://go.vansh.nyc/HK"
   },
+  "5df11ee25616389c": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-09",
+    "title": "Software Engineer (Thermal & Fluid Analysis)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8976476002?gh_jid=8976476002"
+  },
   "5df227d95ae947f4": {
     "company": "Twitch",
     "first_seen": "2026-11-05",
@@ -14122,12 +14164,6 @@
     "first_seen": "2026-08-18",
     "title": "Quantitative Analytics Program - Risk Analytics and Decision Science - RADS Masters",
     "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/CHARLOTTE-NC/XMLNAME-2027-Quantitative-Analytics-Program---Risk-Analytics-and-Decision-Science--RADS-Masters----Early-Careers_R-569399"
-  },
-  "5e5db83280a80e8e": {
-    "company": "Cisco",
-    "first_seen": "2026-08-10",
-    "title": "Software Engineer 3 - ENG/CPO/WTG ETR",
-    "url": "https://careers.cisco.com/global/en/job/2022055"
   },
   "5e68fb469a27e587": {
     "company": "Capital One",
@@ -14272,12 +14308,6 @@
     "first_seen": "2026-09-22",
     "title": "Software Engineer, Strategic Defense",
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5244366007?gh_jid=5244366007"
-  },
-  "5f53085b630a6079": {
-    "company": "Cox Automotive",
-    "first_seen": "2026-08-10",
-    "title": "Entry Level Software Engineer",
-    "url": "https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Carmel-IN/Entry-Level-Software-Engineer-Carmel--IN_R202680859"
   },
   "5f57780226f38827": {
     "company": "Axon",
@@ -14645,6 +14675,12 @@
     "title": "Machine Learning Engineer Graduate - Data Search Recommendation Global E-Commerce",
     "url": "https://lifeattiktok.com/search/7668384123840514309"
   },
+  "61ee178b42fb604a": {
+    "company": "Palantir",
+    "first_seen": "2026-12-09",
+    "title": "Endpoint Systems Engineer",
+    "url": "https://jobs.lever.co/palantir/f28561f3-58a8-459e-a709-779db6b4beb5"
+  },
   "61f8bc18bbabf087": {
     "company": "Salesforce",
     "first_seen": "2026-08-14",
@@ -14722,6 +14758,12 @@
     "first_seen": "2026-11-28",
     "title": "Software Developer New Grad",
     "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Berkeley-Heights-NJ-USA/Software-Developer_R260023733"
+  },
+  "629a5148050a760f": {
+    "company": "Pathward",
+    "first_seen": "2026-12-09",
+    "title": "Software Engineer I",
+    "url": "https://job-boards.greenhouse.io/pathward/jobs/6275418004"
   },
   "62a3a9ca5c314a7f": {
     "company": "SambaNova",
@@ -14807,12 +14849,6 @@
     "title": "Entry Level C++ Software Engineer",
     "url": "https://wolve.pinpointhq.com/en/postings/2b2e514b-4709-4897-960d-77909fe33ab8?ats=pinpointhq"
   },
-  "631fe8d44a7a1fcd": {
-    "company": "OpenAI",
-    "first_seen": "2026-08-10",
-    "title": "Full Stack Software Engineer, Education",
-    "url": "https://jobs.ashbyhq.com/openai/9b1b62f5-1400-4672-910a-fda6f975f642"
-  },
   "6326a3e60c195f34": {
     "company": "Cerebras",
     "first_seen": "2026-11-11",
@@ -14860,6 +14896,12 @@
     "first_seen": "2026-10-26",
     "title": "Full Stack Software Engineer - Application Development",
     "url": "https://jobs.lever.co/palantir/2da4be12-bc7a-4950-87db-e9d68d955ff7"
+  },
+  "63578d5ce392154c": {
+    "company": "Iowa State University",
+    "first_seen": "2026-12-09",
+    "title": "Software Developer 1",
+    "url": "https://isu.wd1.myworkdayjobs.com/IowaStateJobs/job/Ames-IA/Software-Developer-I_R20356"
   },
   "638e799d3ca8b69b": {
     "company": "Capital One",
@@ -15641,12 +15683,6 @@
     "title": "Field Engineer (Developer Platform), Healthcare",
     "url": "https://boards.greenhouse.io/spacex/jobs/8946128002?gh_jid=8946128002"
   },
-  "6806bc8ac4aa9fd4": {
-    "company": "ByteDance",
-    "first_seen": "2026-08-10",
-    "title": "Machine Learning Engineer Graduate - AML-Engine-Orchestration",
-    "url": "https://jobs.bytedance.com/en/position/7671141679848933685/detail"
-  },
   "680b096421bbf0ae": {
     "company": "Hewlett Packard Enterprise",
     "first_seen": "2026-12-07",
@@ -15736,6 +15772,12 @@
     "first_seen": "2026-11-10",
     "title": "Machine Learning Engineer, Transaction Risk",
     "url": "https://stripe.com/jobs/search?gh_jid=8187574"
+  },
+  "68e604d1895545ee": {
+    "company": "CTG",
+    "first_seen": "2026-12-09",
+    "title": "Junior Software Developer",
+    "url": "https://careers.ctg.com/jobs/20643?icims=1&lang=en-us"
   },
   "6902a6359b13633f": {
     "company": "Anduril",
@@ -16402,6 +16444,12 @@
     "first_seen": "2026-08-19",
     "title": "Software Engineer, Tracking",
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5215629007?gh_jid=5215629007"
+  },
+  "6d527433c9256619": {
+    "company": "Morgan Stanley",
+    "first_seen": "2026-12-09",
+    "title": "C++ Developer",
+    "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/C---Developer_JR027088"
   },
   "6d62d67258ae2da2": {
     "company": "Capital One",
@@ -17201,6 +17249,12 @@
     "title": "Software Engineer New Grad - Query Engines",
     "url": "https://jobs.lever.co/palantir/90329118-d9b7-4b96-acdf-13377e3196ac/apply"
   },
+  "7270bde6e90ba695": {
+    "company": "Capital One",
+    "first_seen": "2026-12-09",
+    "title": "Full Stack Engineer 5",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-Stack-Engineer-5_R1007251-1"
+  },
   "7272469bcc515361": {
     "company": "Palantir",
     "first_seen": "2026-10-26",
@@ -17399,6 +17453,12 @@
     "title": "Software Engineer",
     "url": "https://go.vansh.nyc/jI"
   },
+  "73eeba92da366146": {
+    "company": "Capital One",
+    "first_seen": "2026-12-09",
+    "title": "Full-Stack Engineer 4 (Risk Tech)",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--Risk-Tech-_R1007121-1"
+  },
   "73fe904a476dc4d9": {
     "company": "DTCC",
     "first_seen": "2026-11-03",
@@ -17584,6 +17644,12 @@
     "first_seen": "2026-11-19",
     "title": "Software Engineer (Starlink)",
     "url": "https://boards.greenhouse.io/spacex/jobs/8584271002?gh_jid=8584271002"
+  },
+  "7528c5e92cb02790": {
+    "company": "Capital One",
+    "first_seen": "2026-12-09",
+    "title": "Full-Stack Engineer 5 (Risk Tech)",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-Stack-Engineer-5--Risk-Tech-_R1007080-1"
   },
   "7541504e5c32653e": {
     "company": "Honeywell",
@@ -18461,12 +18527,6 @@
     "title": "Systems Engineer - Missile Defense",
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5272035007?gh_jid=5272035007"
   },
-  "7a94401dd46e1d48": {
-    "company": "IMC Trading",
-    "first_seen": "2026-08-10",
-    "title": "IMC Trading Sim - Singapore",
-    "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4942161101"
-  },
   "7aab29953d823fcc": {
     "company": "Anduril",
     "first_seen": "2026-10-25",
@@ -18910,6 +18970,12 @@
     "first_seen": "2026-11-21",
     "title": "Junior Software Developer",
     "url": "https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=4a45b594-2e7f-4042-9976-8a3b808265ca"
+  },
+  "7db756c3e31cfd35": {
+    "company": "Relativity Space",
+    "first_seen": "2026-12-09",
+    "title": "Software Engineer 1 - Factory Platform",
+    "url": "https://boards.greenhouse.io/relativity/jobs/8949325002"
   },
   "7dbabc026bf30f7e": {
     "company": "Anduril",
@@ -19757,6 +19823,12 @@
     "title": "Software Engineering PMTS",
     "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Software-Engineering-PMTS_JR363144"
   },
+  "8419a6041de0e3fb": {
+    "company": "Salesforce",
+    "first_seen": "2026-12-09",
+    "title": "Software Engineering PMTS",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Software-Engineering-PMTS_JR371284"
+  },
   "841c1d584d883579": {
     "company": "Balyasny Asset Management",
     "first_seen": "2026-10-25",
@@ -20069,6 +20141,12 @@
     "title": "Software Engineer, Secure Devices",
     "url": "https://stripe.com/jobs/search?gh_jid=7982720"
   },
+  "8690b1229ba9c8b6": {
+    "company": "Pathward",
+    "first_seen": "2026-12-09",
+    "title": "Software Engineer I",
+    "url": "https://job-boards.greenhouse.io/pathward/jobs/6275418004"
+  },
   "86910c848ed96757": {
     "company": "NVIDIA",
     "first_seen": "2026-10-26",
@@ -20146,12 +20224,6 @@
     "first_seen": "2026-08-29",
     "title": "Software Engineer",
     "url": "https://ncr.wd1.myworkdayjobs.com/ext_us/job/ATLANTA-GA-USA/Senior-Principal-IT-Architect_R0158013"
-  },
-  "87228189c4ace5e6": {
-    "company": "Cummins",
-    "first_seen": "2026-08-10",
-    "title": "Software Engineer 1",
-    "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2434164"
   },
   "87378c45ab688693": {
     "company": "RTX",
@@ -20266,6 +20338,12 @@
     "first_seen": "2026-11-02",
     "title": "Software Engineer II - XMD",
     "url": "https://www.qualtrics.com/careers/us/en/job/8325680?gh_jid=8325680"
+  },
+  "87c674726f6d4d1d": {
+    "company": "Motorola Solutions",
+    "first_seen": "2026-12-09",
+    "title": "Entry Level Software Engineer",
+    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Entry-level-software-engineer_R70668"
   },
   "87c9a82932b5862e": {
     "company": "TrellisWare Technologies",
@@ -20489,6 +20567,12 @@
     "title": "Software Engineer 1",
     "url": "https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/Software-Engineer-I--Onsite-_01866752-1"
   },
+  "8947436be59a711a": {
+    "company": "Nike",
+    "first_seen": "2026-12-09",
+    "title": "Software Engineer 1",
+    "url": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-97294"
+  },
   "894a4c80585f2038": {
     "company": "Affirm",
     "first_seen": "2026-09-02",
@@ -20638,6 +20722,12 @@
     "first_seen": "2026-10-25",
     "title": "Jr. Software Engineer",
     "url": "https://go.vansh.nyc/wt"
+  },
+  "8a30d11e0657f632": {
+    "company": "Gruve",
+    "first_seen": "2026-12-09",
+    "title": "Junior Full Stack Developer",
+    "url": "https://gruve.ai/careers/?gh_jid=5496553008"
   },
   "8a4509acd52114a3": {
     "company": "OpenAI",
@@ -21287,12 +21377,6 @@
     "title": "Full Stack Engineer",
     "url": "https://careers-peraton.icims.com/jobs/173596/job?mobile=true&needsRedirect=false"
   },
-  "8ec741d4a87134a9": {
-    "company": "Cummins",
-    "first_seen": "2026-08-10",
-    "title": "Product Software Engineer",
-    "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2434259"
-  },
   "8ee6b0221cbf3139": {
     "company": "RTX",
     "first_seen": "2026-10-22",
@@ -21448,6 +21532,12 @@
     "first_seen": "2026-09-03",
     "title": "GTM Business Systems Engineer, Quote-to-Cash",
     "url": "https://jobs.ashbyhq.com/ramp/6310f1b3-1ae2-476c-b4ce-affe530ede26"
+  },
+  "8fed8a90ef38908a": {
+    "company": "Capital One",
+    "first_seen": "2026-12-09",
+    "title": "Full Stack Engineer 4 (Global Payment Network)",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Riverwoods-IL/Full-Stack-Engineer-4--Global-Payment-Network-_R1007086-1"
   },
   "8ff0747b6faec5df": {
     "company": "Cursor",
@@ -21881,6 +21971,12 @@
     "title": "Forward Deployed Software Engineer - US Government",
     "url": "https://jobs.lever.co/palantir/e82b696e-a085-4bbf-8bcb-6d2c4f8cf2f7"
   },
+  "923217ea13be6d0e": {
+    "company": "Capital One",
+    "first_seen": "2026-12-09",
+    "title": "Machine Learning Engineer 4 (Risk Tech)",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Machine-Learning-Engineer-4--Risk-Tech-_R1007117"
+  },
   "923ad703068ae739": {
     "company": "Microsoft",
     "first_seen": "2026-12-03",
@@ -22000,6 +22096,12 @@
     "first_seen": "2026-12-08",
     "title": "Software Engineering PMTS",
     "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Software-Engineering-PMTS_JR370329"
+  },
+  "935e21f72e17c9a4": {
+    "company": "Rocket Lab Corporation",
+    "first_seen": "2026-12-09",
+    "title": "Flight Software Engineer 1",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7785980003"
   },
   "93664e1b20fa6b04": {
     "company": "Leidos",
@@ -22667,6 +22769,12 @@
     "title": "Software Engineer",
     "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26009560"
   },
+  "97583ca6a313213b": {
+    "company": "Capital One",
+    "first_seen": "2026-12-09",
+    "title": "Full-stack Engineer 5 (Risk Tech)",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-5--Risk-Tech-_R1007258-1"
+  },
   "975b71db7814a4a4": {
     "company": "Whoop",
     "first_seen": "2026-10-06",
@@ -22762,6 +22870,12 @@
     "first_seen": "2026-09-24",
     "title": "SRE Systems Engineer (TS/SCI Clearance)",
     "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Virginia---Herndon/SRE-Systems-Engineer--TS-SCI-Clearance-_JR357286"
+  },
+  "97d1ac059d4a140b": {
+    "company": "Ramp",
+    "first_seen": "2026-12-09",
+    "title": "Software Engineer, Backend, Identity",
+    "url": "https://jobs.ashbyhq.com/ramp/8fa367de-71ba-409e-befd-175a163acb1b"
   },
   "97d9cc43ce12d990": {
     "company": "Akuna Capital University",
@@ -23615,12 +23729,6 @@
     "title": "Software Engineer - Full Stack",
     "url": "https://nwis.wd12.myworkdayjobs.com/NW/job/Sterling-VA/Software-Engineer---Full-Stack_JR101686"
   },
-  "9d3f42cd52dae42d": {
-    "company": "Anduril",
-    "first_seen": "2026-08-10",
-    "title": "Software Engineer, Battlespace Awareness",
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5207734007?gh_jid=5207734007"
-  },
   "9d403bc2c0b984ce": {
     "company": "Amazon",
     "first_seen": "2026-09-04",
@@ -23890,6 +23998,12 @@
     "first_seen": "2026-08-29",
     "title": "ETF Quantitative Developer",
     "url": "https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Downers-Grove-Illinois/ETF-Quantitative-Developer_R-14868-2"
+  },
+  "9f94f4501e7eec3b": {
+    "company": "Coinbase",
+    "first_seen": "2026-12-09",
+    "title": "Software Engineer",
+    "url": "https://www.coinbase.com/careers/positions/8457950?gh_jid=8457950"
   },
   "9f956db7aafc4147": {
     "company": "OpenAI",
@@ -25055,12 +25169,6 @@
     "title": "Software Engineer, Backend",
     "url": "https://stripe.com/jobs/search?gh_jid=8421091"
   },
-  "a71c5d28e5a00621": {
-    "company": "NVIDIA",
-    "first_seen": "2026-08-10",
-    "title": "AI Computing Software Development Engineer, TensorRT-LLM",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/AI-Computing-Software-Development-Engineer--TensorRT-LLM_JR2022327"
-  },
   "a7237e5083c8b4b5": {
     "company": "SpaceX",
     "first_seen": "2026-10-26",
@@ -25546,6 +25654,12 @@
     "first_seen": "2026-11-07",
     "title": "IT Network Infrastructure Engineer, Launch",
     "url": "https://boards.greenhouse.io/spacex/jobs/8933928002?gh_jid=8933928002"
+  },
+  "aa7fb1722f47cebf": {
+    "company": "Palantir",
+    "first_seen": "2026-12-09",
+    "title": "Endpoint Systems Engineer",
+    "url": "https://jobs.lever.co/palantir/2b6793b8-2516-4700-a5b5-a66d86680d2a"
   },
   "aa80e9958fc749db": {
     "company": "Salesforce",
@@ -26411,12 +26525,6 @@
     "title": "Software Engineer",
     "url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Software-Engineer_REQ_0000079261-2"
   },
-  "b08cff13bc7b4c50": {
-    "company": "Cummins",
-    "first_seen": "2026-08-10",
-    "title": "Electronic Systems Engineer - Software",
-    "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2433277"
-  },
   "b09bf991b455d5e5": {
     "company": "Apple",
     "first_seen": "2026-08-29",
@@ -26933,6 +27041,12 @@
     "title": "Systems Engineer 1",
     "url": "https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-VA-ARLINGTON-VA1--2461-S-Clark-St--BLDG-1-Ste-1000/Systems-Engineer-I--Onsite-_01869910"
   },
+  "b4b5eae8fc4d2b22": {
+    "company": "Capital One",
+    "first_seen": "2026-12-09",
+    "title": "Full-stack Engineer 4 (Python, Spark)",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4--Python--Spark-_R1004251-1"
+  },
   "b4bed9282e9a3b12": {
     "company": "Morgan Stanley",
     "first_seen": "2026-09-22",
@@ -27401,12 +27515,6 @@
     "title": "Junior Software Engineer",
     "url": "https://jobs.ashbyhq.com/trulioo/51347dfe-5ba8-4480-a225-ffd7f641613e/application?embed=true"
   },
-  "b75b6cc5f9b3280f": {
-    "company": "Cummins",
-    "first_seen": "2026-08-10",
-    "title": "Software Engineer 1",
-    "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2435081"
-  },
   "b76164c1edfed6bd": {
     "company": "Affirm",
     "first_seen": "2026-11-21",
@@ -27515,6 +27623,12 @@
     "title": "NVIDIA 2027 New College Graduate: Software Engineering - China",
     "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/NVIDIA-2027-New-College-Graduate--Software-Engineering---China_JR2024111"
   },
+  "b811da02c228bd39": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-09",
+    "title": "Developer Experience Engineer",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8969402002?gh_jid=8969402002"
+  },
   "b8278d37c5fafcb5": {
     "company": "Capital One",
     "first_seen": "2026-11-25",
@@ -27580,6 +27694,12 @@
     "first_seen": "2026-11-14",
     "title": "Software Engineer, Fullstack, Spend Controls",
     "url": "https://jobs.ashbyhq.com/ramp/6e717b06-6613-42ad-a1ee-f852a305fa37"
+  },
+  "b88c5146d4640ad0": {
+    "company": "Dell Technologies",
+    "first_seen": "2026-12-09",
+    "title": "New Grad 2027: ISG Software Engineer 1",
+    "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/297772"
   },
   "b89198e0471fa3b7": {
     "company": "Anduril",
@@ -28241,6 +28361,12 @@
     "title": "Software Engineer, Delivery / CD",
     "url": "https://jobs.ashbyhq.com/openai/e14fc37c-7ae5-4a6b-ba0d-a36860cf9bb2"
   },
+  "bcdd5096e35e46bd": {
+    "company": "Capital One",
+    "first_seen": "2026-12-09",
+    "title": "Full-stack Engineer 4 (Risk Tech)",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4--Risk-Tech-_R1007248-1"
+  },
   "bce9772283aab02d": {
     "company": "Tesla",
     "first_seen": "2026-10-25",
@@ -28853,12 +28979,6 @@
     "title": "AI Infrastructure Engineer, pAGI",
     "url": "https://jobs.ashbyhq.com/openai/b2250643-bfd0-4ce6-abbf-cb7e8c8123ba"
   },
-  "c057f2022426be3a": {
-    "company": "Cummins",
-    "first_seen": "2026-08-10",
-    "title": "Electronic Systems Engineer - Software",
-    "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2434473"
-  },
   "c06773503738695d": {
     "company": "SpaceX",
     "first_seen": "2026-11-29",
@@ -29261,6 +29381,12 @@
     "title": "Software Engineer, Product Infrastructure - Agent Runtime",
     "url": "https://jobs.ashbyhq.com/openai/5ed99d32-eed1-4679-b7b4-037de073e57c"
   },
+  "c2b19d29e8cc00a7": {
+    "company": "Capital One",
+    "first_seen": "2026-12-09",
+    "title": "Full-stack Engineer 4 (Java, Python, Docker, AI) (Enterprise Platforms Technology)",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Full-stack-Engineer-4--Java--Python--Docker--AI---Enterprise-Platforms-Technology-_R1001749-1"
+  },
   "c2b86ebf2e06c274": {
     "company": "DEKA",
     "first_seen": "2026-11-19",
@@ -29555,12 +29681,6 @@
     "title": "Software Engineer",
     "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Milpitas-California-US/Software-Engineer_2023271"
   },
-  "c47c551aeee16df8": {
-    "company": "Anduril",
-    "first_seen": "2026-08-10",
-    "title": "Software Engineer, C++",
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5207735007?gh_jid=5207735007"
-  },
   "c481b2b3d84fae64": {
     "company": "Avalore",
     "first_seen": "2026-10-04",
@@ -29812,6 +29932,12 @@
     "first_seen": "2026-11-10",
     "title": "Full-stack Engineer 4",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/San-Francisco--CA/Full-stack-Engineer-4_R1005466-1"
+  },
+  "c5c0617465c05d58": {
+    "company": "Peraton",
+    "first_seen": "2026-12-09",
+    "title": "Software Engineer",
+    "url": "https://peraton.jibeapply.com/jobs/182597?icims=1&lang=en-us"
   },
   "c5c781f006ba2823": {
     "company": "Nuro",
@@ -30095,12 +30221,6 @@
     "title": "Software Engineer",
     "url": "https://go.vansh.nyc/Kh"
   },
-  "c836d2746fbd3534": {
-    "company": "LPL Financial Holdings",
-    "first_seen": "2026-08-10",
-    "title": "Software Engineering New Grad",
-    "url": "https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/New-Grad-2027---Software-Engineering_R-052475"
-  },
   "c849366a58fd1bcf": {
     "company": "Anduril",
     "first_seen": "2026-10-19",
@@ -30226,6 +30346,12 @@
     "first_seen": "2026-11-26",
     "title": "Software Engineer, Starlink Network",
     "url": "https://boards.greenhouse.io/spacex/jobs/8938556002?gh_jid=8938556002"
+  },
+  "c925165725991e9b": {
+    "company": "Salesforce",
+    "first_seen": "2026-12-09",
+    "title": "Software Engineering SMTS - Data (Remote)",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Software-Engineering-LMTS---Data--Remote-_JR363374"
   },
   "c92fd5a9910f629c": {
     "company": "SpaceX",
@@ -30562,6 +30688,12 @@
     "first_seen": "2026-08-19",
     "title": "Wi-Fi Software Engineer (Starlink)",
     "url": "https://boards.greenhouse.io/spacex/jobs/8715832002?gh_jid=8715832002"
+  },
+  "cb8f6ca30e2185c3": {
+    "company": "Anduril",
+    "first_seen": "2026-12-09",
+    "title": "Production Software Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5320928007?gh_jid=5320928007"
   },
   "cb92819eebe96686": {
     "company": "Domino",
@@ -31409,6 +31541,12 @@
     "title": "Software Engineer Full Stack / Backend 1",
     "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Austin-Texas-US/Software-Engineer-Full-Stack---Backend-I--Full-Time----United-States_2028784"
   },
+  "d1cc3307f473ee51": {
+    "company": "Persona AI",
+    "first_seen": "2026-12-09",
+    "title": "Machine Learning Engineer 1",
+    "url": "https://jobs.ashbyhq.com/persona.ai/1835440e-bd08-4c06-a0f5-4865017c7376/application?embed=true"
+  },
   "d1df424c652fb5ca": {
     "company": "NVIDIA",
     "first_seen": "2026-09-30",
@@ -31643,6 +31781,12 @@
     "title": "Software Engineer, Monetization ML Infrastructure",
     "url": "https://jobs.ashbyhq.com/openai/348ac6bf-a5c3-43d1-a14a-5f1a3c8d90fa"
   },
+  "d32a061021a2a80b": {
+    "company": "Capital One",
+    "first_seen": "2026-12-09",
+    "title": "Full-stack Engineer 4",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-stack-Engineer-4_R1007082-1"
+  },
   "d33e069fd953efb6": {
     "company": "CAI",
     "first_seen": "2026-09-17",
@@ -31666,6 +31810,12 @@
     "first_seen": "2026-10-26",
     "title": "Systems Software Engineer, Management Plane",
     "url": "https://jobs.ashbyhq.com/openai/21229750-8bd1-4134-a20e-2a8922b88806"
+  },
+  "d351c88376f03bf0": {
+    "company": "Leidos",
+    "first_seen": "2026-12-09",
+    "title": "Java Software Engineer",
+    "url": "https://leidos.wd5.myworkdayjobs.com/External/job/San-Diego-CA/Java-Software-Engineer_R-00196797"
   },
   "d3530fccf3bf838e": {
     "company": "Anduril",
@@ -33425,6 +33575,12 @@
     "title": "Software Engineer 1",
     "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-108--400-Collins-Rd-NE--BLDG-108/Software-Engineer-I--Onsite-_01882229"
   },
+  "de72db4a4705d49a": {
+    "company": "Capital One",
+    "first_seen": "2026-12-09",
+    "title": "Full-stack Engineer 4",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-stack-Engineer-4_R1006789-2"
+  },
   "de8f370656b8adb6": {
     "company": "TransCore",
     "first_seen": "2026-11-21",
@@ -33551,6 +33707,12 @@
     "title": "C# Software Engineer - Engineering",
     "url": "https://caci.wd1.myworkdayjobs.com/external/job/Everett-WA-US/C--Software-Engineer_330694"
   },
+  "df69ecfa9bbe4734": {
+    "company": "Pathward",
+    "first_seen": "2026-12-09",
+    "title": "Software Engineer 1",
+    "url": "https://job-boards.greenhouse.io/pathward/jobs/6275418004"
+  },
   "df6a171275b3ae96": {
     "company": "Markon",
     "first_seen": "2026-11-12",
@@ -33646,6 +33808,12 @@
     "first_seen": "2026-11-15",
     "title": "Embedded Software Engineer",
     "url": "https://vantive.wd108.myworkdayjobs.com/Vantive/job/Plymouth-Minnesota/Embedded-Software-Engineer--hybrid-_JR-198138-1"
+  },
+  "e090c72c21587ff7": {
+    "company": "iTradeNetwork",
+    "first_seen": "2026-12-09",
+    "title": "AI/ML Software Engineer",
+    "url": "https://www.itradenetwork.com/jobs/5290252008?gh_jid=5290252008"
   },
   "e0b189491b80021d": {
     "company": "Perpay",
@@ -34006,6 +34174,12 @@
     "first_seen": "2026-10-23",
     "title": "Algorithm Developer (Master's)",
     "url": "https://amat.wd1.myworkdayjobs.com/en-US/external/job/Santa-ClaraCA/Algorithm-Developer--Masters-Degree--New-College-Grad--Santa-Clara-_R2631780"
+  },
+  "e3958c2131de3777": {
+    "company": "Iowa State University",
+    "first_seen": "2026-12-09",
+    "title": "Software Developer 1",
+    "url": "https://isu.wd1.myworkdayjobs.com/IowaStateJobs/job/Ames-IA/Software-Developer-I_R20304"
   },
   "e3a33e3bd34ae6c6": {
     "company": "Cursor",
@@ -35849,12 +36023,6 @@
     "title": "Software Engineer, OpenAI Presence",
     "url": "https://jobs.ashbyhq.com/openai/b94099f6-8418-48b0-82b5-5953a27d636f"
   },
-  "efd56f42106cf330": {
-    "company": "Cisco",
-    "first_seen": "2026-08-10",
-    "title": "Software Engineer 3 - ENG/CPO/WTG ETR",
-    "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Milpitas-California-US/Software-Engineer-III--Full-Time----United-States-ENG-CPO-WTG-ETR_2022055"
-  },
   "efe5fb74dc478030": {
     "company": "Microsoft",
     "first_seen": "2026-08-15",
@@ -36160,6 +36328,12 @@
     "first_seen": "2026-12-05",
     "title": "Graduate Software Engineer",
     "url": "https://lifeattiktok.com/search/7668566347702569269"
+  },
+  "f27ede32ea53ce44": {
+    "company": "Intuit",
+    "first_seen": "2026-12-09",
+    "title": "Software Engineer 1 - Distributed Tracing Platform",
+    "url": "https://jobs.intuit.com/job/san-diego/software-engineer-1-distributed-tracing-platform/27595/104349906048"
   },
   "f284719c4ebc7bf0": {
     "company": "Aurelian",
@@ -37469,6 +37643,12 @@
     "title": "New Grad: Software Engineer, Production Infrastructure",
     "url": "https://jobs.lever.co/palantir/15844944-fb69-4b57-9531-e988650b20c6"
   },
+  "fb6be9add1d5c704": {
+    "company": "Capital One",
+    "first_seen": "2026-12-09",
+    "title": "Full-stack Engineer 4",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/San-Francisco--CA/Full-stack-Engineer-4_R1007058"
+  },
   "fb7840d1a567c93c": {
     "company": "Palantir",
     "first_seen": "2026-10-27",
@@ -38116,6 +38296,12 @@
     "first_seen": "2026-08-11",
     "title": "Business Technology Programmer 1 - VCS Scheduling",
     "url": "https://careers.huntingtoningalls.com/job/Newport-News-BUS-TECH-PROGRAMMER-1-Virg/1418109900/?ats=successfactors"
+  },
+  "ff8f2229919cdc02": {
+    "company": "Capital One",
+    "first_seen": "2026-12-09",
+    "title": "Full Stack Engineer 5",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-Stack-Engineer-5_R1007109-1"
   },
   "ff92047717ec832c": {
     "company": "SpaceX",
